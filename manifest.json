@@ -1,0 +1,693 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Open Voynich Data",
+  "version": "1.0.0",
+  "date": "2026-12-24",
+  "contentDigest": "5095cb61ebdbf71604678dd47f9c5a0c45823f7ffc08d8229b4f0d868e32352b",
+  "recordCount": 30716,
+  "datasets": [
+    {
+      "id": "glyph-frequencies",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 239,
+      "fingerprint": "0330463ca2017371"
+    },
+    {
+      "id": "glyph-positions",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 239,
+      "fingerprint": "01dac95551144602"
+    },
+    {
+      "id": "glyph-transitions",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 1255,
+      "fingerprint": "0c611925bd104aad"
+    },
+    {
+      "id": "word-frequencies",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 16245,
+      "fingerprint": "90bca169b4fb33b8"
+    },
+    {
+      "id": "page-statistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 452,
+      "fingerprint": "af3ad7d9f4dc9670"
+    },
+    {
+      "id": "line-statistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 10600,
+      "fingerprint": "f988cb00412499c0"
+    },
+    {
+      "id": "generated-text-statistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 210,
+      "fingerprint": "9d9cda4b6cfe2eb5"
+    },
+    {
+      "id": "position-statistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 407,
+      "fingerprint": "a2817d56a7ff78e5"
+    },
+    {
+      "id": "word-group-statistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 368,
+      "fingerprint": "3c963309c03ce701"
+    },
+    {
+      "id": "scribe-statistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 233,
+      "fingerprint": "2bde98670c15130a"
+    },
+    {
+      "id": "computing-statistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 458,
+      "fingerprint": "25c5dbd57edfc222"
+    },
+    {
+      "id": "research-summaries",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "license": "CC-BY-4.0",
+      "recordCount": 10,
+      "fingerprint": "3d125b201181545b"
+    }
+  ],
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size": 483,
+      "sha256": "4a5819160fe9a5170abf4c66798c70eabdba5affd1d2a6ace50089a3fd0e17b4"
+    },
+    {
+      "path": "CITATION.cff",
+      "size": 673,
+      "sha256": "8cad9c6b59c09e9d5ba12ac6c4b9886c59a34d9d2aae6023e4d85657a3a99dac"
+    },
+    {
+      "path": "LICENSE.md",
+      "size": 4362,
+      "sha256": "8db844e9685847a65044a7d8ff9eb771b2a9d53451bfcbb23e53c4f59ad5c88d"
+    },
+    {
+      "path": "README.md",
+      "size": 3234,
+      "sha256": "2608d91ae81ec46e31f94b42ec98c38180a7e7774d04006e457076eb6ab19ee7"
+    },
+    {
+      "path": "catalog.json",
+      "size": 128762,
+      "sha256": "4a22468ebd7c564da424bc7462c9a812a5b0ad21e41d8c296bc78c2b3e62bc9c"
+    },
+    {
+      "path": "docs/AI_ASSISTANCE.md",
+      "size": 1193,
+      "sha256": "42c532b0b1d1090b9ba4d8588ddc5e86fc15c5af7ddb78ed973186ecea4d4399"
+    },
+    {
+      "path": "docs/DATA_DICTIONARY.md",
+      "size": 20632,
+      "sha256": "c57b00b19b0415ad6bb1d2a75d629eefa227122087659a3200b15ba563248ca7"
+    },
+    {
+      "path": "docs/GETTING_STARTED.md",
+      "size": 1400,
+      "sha256": "996ffb9a235e7104b049bbd9764c1447fd0420bb5776a3d1c3b3d6dc7fa7beeb"
+    },
+    {
+      "path": "docs/LIMITATIONS.md",
+      "size": 5805,
+      "sha256": "c04e99dd31c8fec907b6b249dd698ee023bc21656e5ed2b44371a91f79933da1"
+    },
+    {
+      "path": "docs/METHODOLOGY.md",
+      "size": 9771,
+      "sha256": "3e18f5d7075a5742683196c20939e067483a99e93c0e9e53fcd5c570c8c9b37e"
+    },
+    {
+      "path": "docs/RELATIONSHIPS.md",
+      "size": 1288,
+      "sha256": "e4dfd35a628d72b1edc099779e8726681e0f157b5f41da71734df5455b9141a7"
+    },
+    {
+      "path": "docs/REPORTING_ISSUES.md",
+      "size": 526,
+      "sha256": "71c4c08d0d9a501eeba57bb40cc5e0b03d1253c9760722a6e1bf1cf3c520035c"
+    },
+    {
+      "path": "docs/USING_WITH_AI.md",
+      "size": 2432,
+      "sha256": "2f3a0e62008402035c2fbdc385ea8121abbdee5c2a10db30ac0675359e08d5bb"
+    },
+    {
+      "path": "docs/VERSIONING.md",
+      "size": 962,
+      "sha256": "3a6bba0c1e81b8636e20a4f1b204db41259975f1ae056fc25d7aceb88d34ac93"
+    },
+    {
+      "path": "docs/relationships.json",
+      "size": 2570,
+      "sha256": "449ebcaef6a21dcae6e3234a0ecc7e011400a1d14699f3286875a6b30895316b"
+    },
+    {
+      "path": "examples/read_data.py",
+      "size": 1697,
+      "sha256": "6b3de23c1bd9acecd673489a489208b75fd87d9e8921ed1e74e0a7b85516ff51"
+    },
+    {
+      "path": "glyphs/glyph-frequencies/README.md",
+      "size": 2824,
+      "sha256": "bacf58d9fa91a5dfc641116ed61ba837aa80810bc7a4593d3a1b4229e19b4b5d"
+    },
+    {
+      "path": "glyphs/glyph-frequencies/glyph-frequencies.csv",
+      "size": 19558,
+      "sha256": "4e3a60ff978d0e30a15b2dadb00406255f8ccb5fccbd89c740ad7b6547511208"
+    },
+    {
+      "path": "glyphs/glyph-frequencies/glyph-frequencies.json",
+      "size": 44814,
+      "sha256": "e51aedd084452282cf3987ac8fa1eb5200b38ff67e7fb1942061002ceec8d258"
+    },
+    {
+      "path": "glyphs/glyph-positions/README.md",
+      "size": 2562,
+      "sha256": "27135388ca5e419d55f979cc14fde3b16d98967b61b4f8e94195452af7a89a62"
+    },
+    {
+      "path": "glyphs/glyph-positions/glyph-positions.csv",
+      "size": 4994,
+      "sha256": "22b064c6dd586a2569a34077f494e15392215b993a72823386e7426d583f407f"
+    },
+    {
+      "path": "glyphs/glyph-positions/glyph-positions.json",
+      "size": 23344,
+      "sha256": "2a71c1d9fd3b99ec3aa9e0ea40e5d6a69c45622eeaeb18a622d233b42bfe1935"
+    },
+    {
+      "path": "glyphs/glyph-transitions/README.md",
+      "size": 3115,
+      "sha256": "3028618cb74bd002c4a981dc865a9b9cf330e744853b97f55432bab171fe7b5d"
+    },
+    {
+      "path": "glyphs/glyph-transitions/glyph-transitions.csv",
+      "size": 132826,
+      "sha256": "2c0a65f452c8b6c1c607a67dac49c606f27c8838be3a8de309df7ebb3d30d64b"
+    },
+    {
+      "path": "glyphs/glyph-transitions/glyph-transitions.json",
+      "size": 270796,
+      "sha256": "2a04303ea7e66cf2fcad2c49fd6c4c98742ff75dc4dd62c82b0e60bd2e841c3f"
+    },
+    {
+      "path": "linguistics/computing-statistics/README.md",
+      "size": 6865,
+      "sha256": "ba95dedfed42ea1be0e400ce525bbacee2e77738946c9b370ebdb25775379ae7"
+    },
+    {
+      "path": "linguistics/computing-statistics/computing-statistics-complete.json",
+      "size": 8704,
+      "sha256": "f17726452f770f09f98f36386b139f7427172f37cfbce065ec414afb7175aa8e"
+    },
+    {
+      "path": "linguistics/computing-statistics/frequent-words.csv",
+      "size": 1075,
+      "sha256": "54cfcb7b6c7b162cba949e76ad01c2669a7e86a8bceb74affb06ec188f6d2cc0"
+    },
+    {
+      "path": "linguistics/computing-statistics/frequent-words.json",
+      "size": 2857,
+      "sha256": "63477036ea0e692015e8c0d9c738d78cb172e7a84edf21474aa8b275476f844e"
+    },
+    {
+      "path": "linguistics/computing-statistics/hidden-state-symbols.csv",
+      "size": 1349,
+      "sha256": "30599dcc5f68e8f715cc3569bb3fd74c8a3aa79bdec7f34ccda99b48d3bcf3a1"
+    },
+    {
+      "path": "linguistics/computing-statistics/hidden-state-symbols.json",
+      "size": 4219,
+      "sha256": "071d6fdb977e2a50c13d8b2b5e7baf2c4b3465f79224ad55eec97838f79d856b"
+    },
+    {
+      "path": "linguistics/computing-statistics/letter-shares.csv",
+      "size": 2247,
+      "sha256": "70e2d7c4a2b9ee6d752acd4e04b64e6090da3c2ff4305804b3c0683358ae2033"
+    },
+    {
+      "path": "linguistics/computing-statistics/letter-shares.json",
+      "size": 5828,
+      "sha256": "7a0640f9a13c79a679b4f967f815f167d57c2d95af65ba7d1163a031487b8399"
+    },
+    {
+      "path": "linguistics/computing-statistics/network-links.csv",
+      "size": 2598,
+      "sha256": "47ed3baad757326a5ef5888a087d35438f28cea4090db8d8ddab0f164b19ebdb"
+    },
+    {
+      "path": "linguistics/computing-statistics/network-links.json",
+      "size": 7231,
+      "sha256": "387b3e2311e0f8cb4b1f6f36d06b44b0db78ab00864afc38c879c09f261eaf24"
+    },
+    {
+      "path": "linguistics/computing-statistics/network-words.csv",
+      "size": 556,
+      "sha256": "7bffaed75b9bd2e966e72a0824e374acde550102799395be766e78b9912a8faa"
+    },
+    {
+      "path": "linguistics/computing-statistics/network-words.json",
+      "size": 3017,
+      "sha256": "42d5038c89bfe18496a6846c5cfb42800355a46abe997eea98d198dc71edc3a9"
+    },
+    {
+      "path": "linguistics/computing-statistics/text-vocabulary.csv",
+      "size": 146,
+      "sha256": "cec57c35bddd4e46140dc3cb9a8f6b7ff8938de28834b9d625d461a5bd5c70fc"
+    },
+    {
+      "path": "linguistics/computing-statistics/text-vocabulary.json",
+      "size": 322,
+      "sha256": "7e8ca7608a2c7b0c83778b92d2b4f03daaa9aa4ecd44f362eb4588be4dc43ef6"
+    },
+    {
+      "path": "linguistics/computing-statistics/word-ranks.csv",
+      "size": 1829,
+      "sha256": "66d6b707391dfb6f5e41a04f2b32f2b182e9acb90e71f81c80777f0fe273a12f"
+    },
+    {
+      "path": "linguistics/computing-statistics/word-ranks.json",
+      "size": 4524,
+      "sha256": "6e7f73338627e12dbfdcafc4508da909e7264a98c0267e68e1ebdbb7e911050b"
+    },
+    {
+      "path": "linguistics/generated-text-statistics/README.md",
+      "size": 5085,
+      "sha256": "ccfda29c91b4ebfef84961a1771af75bc8d8a4a9e724881e907b5bd063047b1e"
+    },
+    {
+      "path": "linguistics/generated-text-statistics/generated-text-statistics-complete.json",
+      "size": 7156,
+      "sha256": "e754d5bc37d8a0a6a2fd1041980bf6d5c1da341ab31d8665df38a3983367b8a3"
+    },
+    {
+      "path": "linguistics/generated-text-statistics/text-measures.csv",
+      "size": 1828,
+      "sha256": "1d4169a204e3065247bcd2c35e102faedc1f3e72a303b7d8d362d975fbd744f0"
+    },
+    {
+      "path": "linguistics/generated-text-statistics/text-measures.json",
+      "size": 4346,
+      "sha256": "acaec59e768b66a6208f3e6c902e52ce998378cdcd4e9272a00637595df1d267"
+    },
+    {
+      "path": "linguistics/generated-text-statistics/word-length-distribution.csv",
+      "size": 3556,
+      "sha256": "b64d4c06550c2a751f162a9b8fc42f9785bff11b8c05e6270a1cd03844c5734e"
+    },
+    {
+      "path": "linguistics/generated-text-statistics/word-length-distribution.json",
+      "size": 9225,
+      "sha256": "7842f32f25d599cec7f61660b3e39832f5a7a43a78be4d9d3dc35b95b983eb49"
+    },
+    {
+      "path": "linguistics/line-statistics/README.md",
+      "size": 3248,
+      "sha256": "3491f003d088c7e61ca0391f9f7d91960445f78994ec5b976ba018f91a414f7c"
+    },
+    {
+      "path": "linguistics/line-statistics/line-statistics.csv",
+      "size": 383988,
+      "sha256": "24a140d03ed51276bfd30b5eabfcf62d7c8ac6e9f81dea343f5b243cc8de4d44"
+    },
+    {
+      "path": "linguistics/line-statistics/line-statistics.json",
+      "size": 1966866,
+      "sha256": "0d914eb8d25bc1c64bc908fe0324653d473bd01153103cf48cf67520a27a4f8c"
+    },
+    {
+      "path": "linguistics/position-statistics/README.md",
+      "size": 5194,
+      "sha256": "cdb1eb714e68f04f203634fb359042d4d052b55b674f126aa22e163dc97a2734"
+    },
+    {
+      "path": "linguistics/position-statistics/break-deviation.csv",
+      "size": 322,
+      "sha256": "07328d42d38dab2926b8a5a138bd33bacfe1cc56c63a6cabd8758530e1298308"
+    },
+    {
+      "path": "linguistics/position-statistics/break-deviation.json",
+      "size": 781,
+      "sha256": "9b6c1bad9bea996bf04a61b28d409f7937cdb473c37d873944646675b366cf1c"
+    },
+    {
+      "path": "linguistics/position-statistics/position-statistics-complete.json",
+      "size": 10028,
+      "sha256": "f3b868f6359d35bea7e31df0161d92166edcddef1b9fb082ada8595276c22e18"
+    },
+    {
+      "path": "linguistics/position-statistics/rightwardness.csv",
+      "size": 2349,
+      "sha256": "e16fc672cce15d5ddcdfb7e860b76c4470083273d549ca960ff7d77ae6605ab3"
+    },
+    {
+      "path": "linguistics/position-statistics/rightwardness.json",
+      "size": 6571,
+      "sha256": "b4590ee5b434a9e79433e07aee425df47748893a7ad1c32eff3886aefea5c008"
+    },
+    {
+      "path": "linguistics/position-statistics/word-breaks.csv",
+      "size": 5764,
+      "sha256": "c7adc093eb4d105877b1b694d570ac2e3eee0b822bab9e666005a9401dae5d8e"
+    },
+    {
+      "path": "linguistics/position-statistics/word-breaks.json",
+      "size": 19785,
+      "sha256": "70f76959bcdcfaad48a2bb94c0e7fba836652954b6548b31aeb0a574e375a798"
+    },
+    {
+      "path": "linguistics/position-statistics/word-length-by-place.csv",
+      "size": 123,
+      "sha256": "bf437896e9b0765b94e5c05650b47fc52ae1704337b0256c4e761c30f69195cf"
+    },
+    {
+      "path": "linguistics/position-statistics/word-length-by-place.json",
+      "size": 312,
+      "sha256": "e13f0d84ca2cbab46bbc180780fd2705646f2e3111164e47e2115fd6736c08db"
+    },
+    {
+      "path": "linguistics/word-frequencies/README.md",
+      "size": 2446,
+      "sha256": "ab46750540152abdf578a2d8474727a68826e5d3407a0d4af3e3a2e843daad08"
+    },
+    {
+      "path": "linguistics/word-frequencies/word-frequencies.csv",
+      "size": 270098,
+      "sha256": "b5e032f550dd8cc3fb696614c62e88bd5a9bf721b05856941c66201005e6cd59"
+    },
+    {
+      "path": "linguistics/word-frequencies/word-frequencies.json",
+      "size": 1196026,
+      "sha256": "530556e668aeb494ee053e3de05e848ea172f3b8ddf79fabbe0d0cd2ea34958f"
+    },
+    {
+      "path": "linguistics/word-group-statistics/README.md",
+      "size": 4689,
+      "sha256": "9019ff18575bc98412a2e100b23bf8b9821842ee397d3a0bcc0581e6262a4190"
+    },
+    {
+      "path": "linguistics/word-group-statistics/group-words.csv",
+      "size": 739,
+      "sha256": "e600f22c46592744e644653dc78df607d0df5375f463c2451c82d334899103aa"
+    },
+    {
+      "path": "linguistics/word-group-statistics/group-words.json",
+      "size": 2670,
+      "sha256": "187d1523922b47397be2e809aa7774f5b21595a02f823910732509014a24d71d"
+    },
+    {
+      "path": "linguistics/word-group-statistics/information-curves.csv",
+      "size": 1740,
+      "sha256": "0c291e01ae4b340fe95dbf55ac2e2670c9c1abcda5e33afc80ae26c78f4b04b2"
+    },
+    {
+      "path": "linguistics/word-group-statistics/information-curves.json",
+      "size": 4958,
+      "sha256": "e2a1c712568568fe73cdcc23857ee66c6e9d9a880e4237bb6116d77ca44462eb"
+    },
+    {
+      "path": "linguistics/word-group-statistics/label-agreement.csv",
+      "size": 244,
+      "sha256": "988f35c14f1bbb84a8033928b026675c8146d96937fd5fd6e0efeb3e335ab7ef"
+    },
+    {
+      "path": "linguistics/word-group-statistics/label-agreement.json",
+      "size": 483,
+      "sha256": "01011d279f0fb1fb7a31dd5154c71c668e409d3ab4ce0e95bee5551d1572cca9"
+    },
+    {
+      "path": "linguistics/word-group-statistics/page-groups.csv",
+      "size": 2182,
+      "sha256": "9f69693f28f5769bffb489f50b5b7a6116c6b640882d1368120c99c09d1721d0"
+    },
+    {
+      "path": "linguistics/word-group-statistics/page-groups.json",
+      "size": 7824,
+      "sha256": "f56e96b7e5df862685d1e7002636bac3856c7a3f9a2bdb62b080fb6adea1d2b9"
+    },
+    {
+      "path": "linguistics/word-group-statistics/word-group-statistics-complete.json",
+      "size": 32987,
+      "sha256": "24b3a3b684d65ae6a0427f0cc67ccbd8f1f6c5e54509c38c1e65f33eaefad6b7"
+    },
+    {
+      "path": "manuscript/page-statistics/README.md",
+      "size": 3994,
+      "sha256": "94588ed490debb3b1dfd841930b5492f975bffbc6f72d676470738e2b3139784"
+    },
+    {
+      "path": "manuscript/page-statistics/page-statistics.csv",
+      "size": 26864,
+      "sha256": "bf095b9550ba3914c814a0f7a96b2d58ac1e94d6490eb802918a183db0c0cff6"
+    },
+    {
+      "path": "manuscript/page-statistics/page-statistics.json",
+      "size": 115881,
+      "sha256": "e4bef4d3bb5070bd1d1f1cd878bdb962358fd132bf1ad275c1ceec6a47029ae4"
+    },
+    {
+      "path": "manuscript/scribe-statistics/README.md",
+      "size": 4146,
+      "sha256": "b6d520715570788dcd74b25b58fa4786be6d5d88ea13d11c95ebf15e1f20e5b7"
+    },
+    {
+      "path": "manuscript/scribe-statistics/scribe-pages.csv",
+      "size": 4841,
+      "sha256": "668855921de04c1e970cf21567b22c37717d7d2c4d556971a8d924e2779cbce0"
+    },
+    {
+      "path": "manuscript/scribe-statistics/scribe-pages.json",
+      "size": 27973,
+      "sha256": "51cb666f43f358b902e9ae89d4ede25d3a8c7ed4d9ec14367893f8836501c77f"
+    },
+    {
+      "path": "manuscript/scribe-statistics/scribe-statistics-complete.json",
+      "size": 32625,
+      "sha256": "6f363cc0c95ec301eea3e13c2464aa5360d8e9fa0147c7b1a0214bd49feda14e"
+    },
+    {
+      "path": "manuscript/scribe-statistics/scribe-tests.csv",
+      "size": 297,
+      "sha256": "c5c5ab294ad34057f14d12ad7d3aaaf76da2da53efeecffcfa3f2987e88730b4"
+    },
+    {
+      "path": "manuscript/scribe-statistics/scribe-tests.json",
+      "size": 713,
+      "sha256": "1df40b559809bc6d09ea23e286a052cce558bc9e5d13429b53d14c66025022d3"
+    },
+    {
+      "path": "research/research-summaries/README.md",
+      "size": 1777,
+      "sha256": "6d175d86e0312dae43514b0769284ec5064a34454b4a046506be827d6b21501e"
+    },
+    {
+      "path": "research/research-summaries/research-summaries.csv",
+      "size": 3917,
+      "sha256": "50ea3689273251f2ff956613458bc8e57bd4d175e45c1030ab951c51fd175130"
+    },
+    {
+      "path": "research/research-summaries/research-summaries.json",
+      "size": 4734,
+      "sha256": "3a036b60ff6651333056adb46fdf50519beff5def1e4a5d1c3bae7d8d1884c50"
+    },
+    {
+      "path": "schemas/break-deviation.schema.json",
+      "size": 1347,
+      "sha256": "8b166a99ba79ff94277c49078f39f129906ca4e0343a7feccad06dd9859030e4"
+    },
+    {
+      "path": "schemas/catalog.schema.json",
+      "size": 14271,
+      "sha256": "6f6d5e130e04a450fccfcfb8d39f5337ab51fbf9c2759252fdfa5179efb1da51"
+    },
+    {
+      "path": "schemas/computing-statistics-complete.schema.json",
+      "size": 12683,
+      "sha256": "7cac3bc8046d6f8721393630919e2b7ad9a461b75a483d43bb03e0043fc5c611"
+    },
+    {
+      "path": "schemas/frequent-words.schema.json",
+      "size": 1143,
+      "sha256": "c41a260a9bbd53383f218806fd14e0e8f8a223ad286ae6bfc054a85d51392b28"
+    },
+    {
+      "path": "schemas/generated-text-statistics-complete.schema.json",
+      "size": 44220,
+      "sha256": "60de626f95ad21bc2147357e5f002cdbb29f436ac03e7486321c40ba3e07f522"
+    },
+    {
+      "path": "schemas/glyph-frequencies.schema.json",
+      "size": 2086,
+      "sha256": "9edf13288f1095efb76cd238917eee6d64b628c976d1440cba0180d41d0c2191"
+    },
+    {
+      "path": "schemas/glyph-positions.schema.json",
+      "size": 1648,
+      "sha256": "870974aed95fc71e0303dd88c3742dead0cf8342dc5443feab111d1eff95830d"
+    },
+    {
+      "path": "schemas/glyph-transitions.schema.json",
+      "size": 2144,
+      "sha256": "6817d3b62c241f8bed22a91502b71113a5c58491fb35e81e33bc0acf5002da3d"
+    },
+    {
+      "path": "schemas/group-words.schema.json",
+      "size": 887,
+      "sha256": "6cd82e62bcd1bf94644e5f11c2f975d8f05f404e3d18609f3e06ee1498300c1c"
+    },
+    {
+      "path": "schemas/hidden-state-symbols.schema.json",
+      "size": 1347,
+      "sha256": "8e36d469fb45453efd48d9de14a19ab5f1c87888764438c8f31e328a9c3bd3e0"
+    },
+    {
+      "path": "schemas/information-curves.schema.json",
+      "size": 999,
+      "sha256": "314deb41a48eaf58f7e128e3eb3ca79c4b4c53ee6184010f79ae365300ea9706"
+    },
+    {
+      "path": "schemas/label-agreement.schema.json",
+      "size": 1699,
+      "sha256": "8327117b967d2098eac8791c87ceb8679f1ddbd35c4d88f23021ced38c37c563"
+    },
+    {
+      "path": "schemas/letter-shares.schema.json",
+      "size": 1021,
+      "sha256": "bd266fcedb26477340eb9b0016848d01ad0e82ae50a1130f2aab68db8cdf5a60"
+    },
+    {
+      "path": "schemas/line-statistics.schema.json",
+      "size": 2724,
+      "sha256": "85372d24f7d667e59aa00669036e82b5965c42524387f7eef005aed7c3273762"
+    },
+    {
+      "path": "schemas/network-links.schema.json",
+      "size": 1331,
+      "sha256": "31f2ec318af326e1a8f65022182a7006bad36c0c552553cc25040658fd105c0e"
+    },
+    {
+      "path": "schemas/network-words.schema.json",
+      "size": 1470,
+      "sha256": "8bb0dd2961491a007c79d8bc85eed8508d5bacd9b234f765b09e00354562a0ea"
+    },
+    {
+      "path": "schemas/page-groups.schema.json",
+      "size": 1025,
+      "sha256": "abe511d1011bd3a775f82171bf6ff580bb76ed0ba425e8e06e87a23d3ed546e6"
+    },
+    {
+      "path": "schemas/page-statistics.schema.json",
+      "size": 3757,
+      "sha256": "7086f5d57f3d75ada8416abc0bce9b6ab1bbbe3f202a4549b95134067b813ead"
+    },
+    {
+      "path": "schemas/position-statistics-complete.schema.json",
+      "size": 79642,
+      "sha256": "ded2f515af81121ea21654ca18ca6d3eee13fd9ab5a177afbb607b5c8269fe5f"
+    },
+    {
+      "path": "schemas/research-summaries.schema.json",
+      "size": 1442,
+      "sha256": "d9f1ba06d5ddb59fe6c0ab7f1f831ad48b973cddb43e7e6b440f8ff716a42aa5"
+    },
+    {
+      "path": "schemas/rightwardness.schema.json",
+      "size": 2173,
+      "sha256": "27f2e0c238e1f716dbb523d4232fdcff9e688c65077724ae00bf77239f9c7c5d"
+    },
+    {
+      "path": "schemas/scribe-pages.schema.json",
+      "size": 2105,
+      "sha256": "3b11a10d82114a4c0a42000131b14f849bd7706f6f33a0a953570fe7464d9c35"
+    },
+    {
+      "path": "schemas/scribe-statistics-complete.schema.json",
+      "size": 15518,
+      "sha256": "6d26bfb18a62d3064e337d94175e9cf28897ae76af3bdd4d51aab1e2538640de"
+    },
+    {
+      "path": "schemas/scribe-tests.schema.json",
+      "size": 2011,
+      "sha256": "68e68882e409e9e126bbeddf0d2ab1ac0449a7aa04ad15383c02fdba9fa2e46f"
+    },
+    {
+      "path": "schemas/text-measures.schema.json",
+      "size": 3621,
+      "sha256": "3513445ac70a4cf14d324789164b29a6074020c107ad88c4bf6bd09f02e6cbde"
+    },
+    {
+      "path": "schemas/text-vocabulary.schema.json",
+      "size": 1107,
+      "sha256": "4cf5e3c2997a44564223ed6d020b4b081a0c18defac0c54f237efc4f643e471e"
+    },
+    {
+      "path": "schemas/word-breaks.schema.json",
+      "size": 1190,
+      "sha256": "ceae9de95dcdb0461003adbe3d6b3c87b5a35d04eda0947ceaf2b6475e41f7c1"
+    },
+    {
+      "path": "schemas/word-frequencies.schema.json",
+      "size": 1241,
+      "sha256": "f8c034105aeb455759906e6dbede111696955dc801110a33247eebe5c6a1083d"
+    },
+    {
+      "path": "schemas/word-group-statistics-complete.schema.json",
+      "size": 22708,
+      "sha256": "798f7a497ff264cd2bbc69e169cb57ab879522eda8bc43d691982f6b3b2abd26"
+    },
+    {
+      "path": "schemas/word-length-by-place.schema.json",
+      "size": 1136,
+      "sha256": "93638d072a6ebd026249d4ddbd4a134939f6aba3a1ab92ab249da1aa5bb1873e"
+    },
+    {
+      "path": "schemas/word-length-distribution.schema.json",
+      "size": 1179,
+      "sha256": "fe0000beca83eedc0e52270c4df1f9e0fff504bb65ced398c8d279323f365f89"
+    },
+    {
+      "path": "schemas/word-ranks.schema.json",
+      "size": 1065,
+      "sha256": "d0a78791441e0b736ffc19587f2c4cf61ad3cf633f86274674df97a10cbd5f22"
+    }
+  ]
+}

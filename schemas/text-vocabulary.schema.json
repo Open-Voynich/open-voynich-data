@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "text-vocabulary",
+  "description": "Word and letter frequencies of five texts, hidden Markov models with two states, and two networks of the most common words.",
+  "x-dataset": "computing-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "text"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "text",
+      "words",
+      "word_types",
+      "once"
+    ],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "voynichA and voynichB: body text in Currier A and B. latin, italian, english: Caesar, Dante, Genesis (King James)."
+      },
+      "words": {
+        "type": "integer",
+        "description": "Length of the text in words.",
+        "minimum": 0
+      },
+      "word_types": {
+        "type": "integer",
+        "description": "Different words.",
+        "minimum": 0
+      },
+      "once": {
+        "type": "integer",
+        "description": "Words that occur once.",
+        "minimum": 0
+      }
+    }
+  }
+}

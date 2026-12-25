@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "research-summaries",
+  "description": "Title, question and kind of evidence of the research topics.",
+  "x-dataset": "research-summaries",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "topic"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "topic",
+      "title_en",
+      "summary_en",
+      "question_en",
+      "category",
+      "evidence",
+      "url"
+    ],
+    "properties": {
+      "topic": {
+        "type": "string",
+        "description": "Id of the topic, also in its address."
+      },
+      "title_en": {
+        "type": "string",
+        "description": "Title in English."
+      },
+      "summary_en": {
+        "type": "string",
+        "description": "One sentence on the topic."
+      },
+      "question_en": {
+        "type": "string",
+        "description": "Research question."
+      },
+      "category": {
+        "type": "string",
+        "description": "Subject.",
+        "enum": [
+          "language",
+          "writing",
+          "illustrations",
+          "history"
+        ]
+      },
+      "evidence": {
+        "type": "string",
+        "description": "What the topic rests on, joined with \"; \": synthesis, hypothesis, reproduction, experiment."
+      },
+      "url": {
+        "type": "string",
+        "description": "Page of the topic."
+      }
+    }
+  }
+}

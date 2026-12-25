@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "hidden-state-symbols",
+  "description": "Word and letter frequencies of five texts, hidden Markov models with two states, and two networks of the most common words.",
+  "x-dataset": "computing-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "model",
+    "symbol"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "model",
+      "symbol",
+      "share",
+      "first_state"
+    ],
+    "properties": {
+      "model": {
+        "type": "string",
+        "description": "latin: Latin letters. eva: Voynich B in EVA. joined: the same with benches, benched gallows and i-strokes as one symbol.",
+        "enum": [
+          "latin",
+          "eva",
+          "joined"
+        ]
+      },
+      "symbol": {
+        "type": "string",
+        "description": "Symbol. \"space\" is the space between words."
+      },
+      "share": {
+        "type": "number",
+        "description": "Share of the text.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "first_state": {
+        "type": "number",
+        "description": "Share of its occurrences that the first state writes. The first state is the one that writes the letter a.",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  }
+}

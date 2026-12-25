@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "word-frequencies",
+  "description": "Every transcribed word with its count, length and number of pages.",
+  "x-dataset": "word-frequencies",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "transliteration",
+    "word"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "transliteration",
+      "word",
+      "count",
+      "length",
+      "pages"
+    ],
+    "properties": {
+      "transliteration": {
+        "type": "string",
+        "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a).",
+        "enum": [
+          "zl",
+          "it"
+        ]
+      },
+      "word": {
+        "type": "string",
+        "description": "Transcribed word in EVA."
+      },
+      "count": {
+        "type": "integer",
+        "description": "Number of occurrences.",
+        "minimum": 1
+      },
+      "length": {
+        "type": "integer",
+        "description": "Length in glyphs.",
+        "minimum": 1
+      },
+      "pages": {
+        "type": "integer",
+        "description": "Folio sides with this word.",
+        "minimum": 1
+      }
+    }
+  }
+}

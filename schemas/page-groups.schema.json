@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "page-groups",
+  "description": "Groups of pages by shared words, their agreement with published labels, and how word information grows with text size.",
+  "x-dataset": "word-group-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "page"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "page",
+      "words",
+      "group"
+    ],
+    "properties": {
+      "page": {
+        "type": "string",
+        "description": "Folio side in the notation of ZL 3b, such as f1r. Panels of a foldout count separately.",
+        "pattern": "^f(\\d+[rv]\\d*|Ros)$"
+      },
+      "words": {
+        "type": "integer",
+        "description": "Paragraph words that were used.",
+        "minimum": 40
+      },
+      "group": {
+        "type": "integer",
+        "description": "Group from 1 to 6. The numbers have no order.",
+        "minimum": 1,
+        "maximum": 6
+      }
+    }
+  }
+}

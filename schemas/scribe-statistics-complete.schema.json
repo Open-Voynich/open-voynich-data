@@ -1,0 +1,636 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "scribe-statistics-complete",
+  "description": "All results, with the sheets of each test and the confusion matrix.",
+  "x-dataset": "scribe-statistics",
+  "x-schema-version": "1.0.0",
+  "type": "object",
+  "properties": {
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "quire": {
+            "type": "string"
+          },
+          "sheet": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          },
+          "language": {
+            "type": "string"
+          },
+          "hand": {
+            "type": "string"
+          },
+          "currier": {
+            "type": "string"
+          },
+          "image": {
+            "type": "integer"
+          },
+          "words": {
+            "type": "integer"
+          },
+          "guess": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "quire",
+          "sheet",
+          "section",
+          "language",
+          "hand",
+          "currier",
+          "image",
+          "words"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "split": {
+      "type": "object",
+      "properties": {
+        "f115r/2": {
+          "type": "integer"
+        },
+        "f115r/3": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "f115r/2",
+        "f115r/3"
+      ],
+      "additionalProperties": false
+    },
+    "benchmark": {
+      "type": "object",
+      "properties": {
+        "published": {
+          "type": "object",
+          "properties": {
+            "pages": {
+              "type": "integer"
+            },
+            "mean": {
+              "type": "number"
+            },
+            "range": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "pages",
+            "mean",
+            "range"
+          ],
+          "additionalProperties": false
+        },
+        "sheets": {
+          "type": "object",
+          "properties": {
+            "pages": {
+              "type": "integer"
+            },
+            "mean": {
+              "type": "number"
+            },
+            "range": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "pages",
+            "mean",
+            "range"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "published",
+        "sheets"
+      ],
+      "additionalProperties": false
+    },
+    "tests": {
+      "type": "object",
+      "properties": {
+        "three": {
+          "type": "object",
+          "properties": {
+            "classes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "pages": {
+                    "type": "integer"
+                  },
+                  "sheets": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "right": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "name",
+                  "pages",
+                  "sheets",
+                  "right"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "score": {
+              "type": "number"
+            },
+            "control": {
+              "type": "object",
+              "properties": {
+                "n": {
+                  "type": "integer"
+                },
+                "exact": {
+                  "type": "boolean"
+                },
+                "mean": {
+                  "type": "number"
+                },
+                "range": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "reach": {
+                  "type": "integer"
+                },
+                "p": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "n",
+                "exact",
+                "mean",
+                "range",
+                "reach",
+                "p"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "classes",
+            "score",
+            "control"
+          ],
+          "additionalProperties": false
+        },
+        "herbal12": {
+          "type": "object",
+          "properties": {
+            "classes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "pages": {
+                    "type": "integer"
+                  },
+                  "sheets": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "right": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "name",
+                  "pages",
+                  "sheets",
+                  "right"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "score": {
+              "type": "integer"
+            },
+            "control": {
+              "type": "object",
+              "properties": {
+                "n": {
+                  "type": "integer"
+                },
+                "exact": {
+                  "type": "boolean"
+                },
+                "mean": {
+                  "type": "number"
+                },
+                "range": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "reach": {
+                  "type": "integer"
+                },
+                "p": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "n",
+                "exact",
+                "mean",
+                "range",
+                "reach",
+                "p"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "classes",
+            "score",
+            "control"
+          ],
+          "additionalProperties": false
+        },
+        "herbal25": {
+          "type": "object",
+          "properties": {
+            "classes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "pages": {
+                    "type": "integer"
+                  },
+                  "sheets": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "right": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "name",
+                  "pages",
+                  "sheets",
+                  "right"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "score": {
+              "type": "number"
+            },
+            "control": {
+              "type": "object",
+              "properties": {
+                "n": {
+                  "type": "integer"
+                },
+                "exact": {
+                  "type": "boolean"
+                },
+                "mean": {
+                  "type": "number"
+                },
+                "range": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "reach": {
+                  "type": "integer"
+                },
+                "p": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "n",
+                "exact",
+                "mean",
+                "range",
+                "reach",
+                "p"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "classes",
+            "score",
+            "control"
+          ],
+          "additionalProperties": false
+        },
+        "herbal23": {
+          "type": "object",
+          "properties": {
+            "classes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "pages": {
+                    "type": "integer"
+                  },
+                  "sheets": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "name",
+                  "pages",
+                  "sheets"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "classes"
+          ],
+          "additionalProperties": false
+        },
+        "second": {
+          "type": "object",
+          "properties": {
+            "classes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "pages": {
+                    "type": "integer"
+                  },
+                  "sheets": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "right": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "name",
+                  "pages",
+                  "sheets",
+                  "right"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "score": {
+              "type": "number"
+            },
+            "control": {
+              "type": "object",
+              "properties": {
+                "n": {
+                  "type": "integer"
+                },
+                "exact": {
+                  "type": "boolean"
+                },
+                "mean": {
+                  "type": "number"
+                },
+                "range": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "reach": {
+                  "type": "integer"
+                },
+                "p": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "n",
+                "exact",
+                "mean",
+                "range",
+                "reach",
+                "p"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "classes",
+            "score",
+            "control"
+          ],
+          "additionalProperties": false
+        },
+        "first": {
+          "type": "object",
+          "properties": {
+            "classes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "pages": {
+                    "type": "integer"
+                  },
+                  "sheets": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "right": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "name",
+                  "pages",
+                  "sheets",
+                  "right"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "score": {
+              "type": "number"
+            },
+            "control": {
+              "type": "object",
+              "properties": {
+                "n": {
+                  "type": "integer"
+                },
+                "exact": {
+                  "type": "boolean"
+                },
+                "mean": {
+                  "type": "number"
+                },
+                "range": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "reach": {
+                  "type": "integer"
+                },
+                "p": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "n",
+                "exact",
+                "mean",
+                "range",
+                "reach",
+                "p"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "classes",
+            "score",
+            "control"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "three",
+        "herbal12",
+        "herbal25",
+        "herbal23",
+        "second",
+        "first"
+      ],
+      "additionalProperties": false
+    },
+    "confusion": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "marks": {
+      "type": "object",
+      "properties": {
+        "names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "words": {
+                "type": "integer"
+              },
+              "share": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "required": [
+              "name",
+              "words",
+              "share"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "names",
+        "groups"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "pages",
+    "split",
+    "benchmark",
+    "tests",
+    "confusion",
+    "marks"
+  ],
+  "additionalProperties": false
+}

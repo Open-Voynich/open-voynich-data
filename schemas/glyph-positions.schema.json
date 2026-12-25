@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "glyph-positions",
+  "description": "How often each glyph is the first, a middle, the last or the only glyph of a word.",
+  "x-dataset": "glyph-positions",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "transliteration",
+    "glyph"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "transliteration",
+      "glyph",
+      "total",
+      "initial",
+      "medial",
+      "final",
+      "single"
+    ],
+    "properties": {
+      "transliteration": {
+        "type": "string",
+        "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a).",
+        "enum": [
+          "zl",
+          "it"
+        ]
+      },
+      "glyph": {
+        "type": "string",
+        "description": "Glyph in EVA. A code such as @152; is a rare sign of extended EVA."
+      },
+      "total": {
+        "type": "integer",
+        "description": "All counted cases. Equal to count in glyph-frequencies.",
+        "minimum": 1
+      },
+      "initial": {
+        "type": "integer",
+        "description": "First glyph of a word of two or more.",
+        "minimum": 0
+      },
+      "medial": {
+        "type": "integer",
+        "description": "Neither first nor last.",
+        "minimum": 0
+      },
+      "final": {
+        "type": "integer",
+        "description": "Last glyph of a word of two or more.",
+        "minimum": 0
+      },
+      "single": {
+        "type": "integer",
+        "description": "The only glyph of a word.",
+        "minimum": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "frequent-words",
+  "description": "Word and letter frequencies of five texts, hidden Markov models with two states, and two networks of the most common words.",
+  "x-dataset": "computing-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "text",
+    "rank"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "text",
+      "rank",
+      "word",
+      "share"
+    ],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "voynichA and voynichB: body text in Currier A and B. latin, italian, english: Caesar, Dante, Genesis (King James)."
+      },
+      "rank": {
+        "type": "integer",
+        "description": "Place by frequency, 1 to 10.",
+        "minimum": 1,
+        "maximum": 10
+      },
+      "word": {
+        "type": "string",
+        "description": "The word. Voynich words are in EVA."
+      },
+      "share": {
+        "type": "number",
+        "description": "Share of all words.",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  }
+}

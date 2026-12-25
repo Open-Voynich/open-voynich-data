@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "word-length-distribution",
+  "description": "Eleven measures of 14 texts of 10,000 words: Voynich text, natural languages, a cipher and generated texts.",
+  "x-dataset": "generated-text-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "text",
+    "length"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "text",
+      "length",
+      "share"
+    ],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "voynichA and voynichB: first 10,000 words of body text in Currier A and B. latin, italian, english, finnish: Caesar, Dante, Genesis (King James), Kalevala. timm: text published by Timm with his own generator. The others are generated."
+      },
+      "length": {
+        "type": "integer",
+        "description": "Word length in characters. 14 stands for 14 or more.",
+        "minimum": 1,
+        "maximum": 14
+      },
+      "share": {
+        "type": "number",
+        "description": "Share of words with this length.",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  }
+}

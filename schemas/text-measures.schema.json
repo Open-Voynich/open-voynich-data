@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "text-measures",
+  "description": "Eleven measures of 14 texts of 10,000 words: Voynich text, natural languages, a cipher and generated texts.",
+  "x-dataset": "generated-text-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "text"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "text",
+      "kind",
+      "made_from",
+      "words",
+      "word_types",
+      "h1",
+      "h2",
+      "mean_length",
+      "sd_length",
+      "mattr",
+      "once_share",
+      "repeat_share",
+      "similar_share",
+      "boundary_information",
+      "drift",
+      "line_start"
+    ],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "voynichA and voynichB: first 10,000 words of body text in Currier A and B. latin, italian, english, finnish: Caesar, Dante, Genesis (King James), Kalevala. timm: text published by Timm with his own generator. The others are generated."
+      },
+      "kind": {
+        "type": "string",
+        "description": "sample: a real or published text. generated: made by a program of this project.",
+        "enum": [
+          "sample",
+          "generated"
+        ]
+      },
+      "made_from": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Text that the generator started from. Empty for samples."
+      },
+      "words": {
+        "type": "integer",
+        "description": "Length of the text in words.",
+        "minimum": 0
+      },
+      "word_types": {
+        "type": "integer",
+        "description": "Different words.",
+        "minimum": 0
+      },
+      "h1": {
+        "type": "number",
+        "description": "Entropy of single characters in bits, with the space as a character.",
+        "minimum": 0
+      },
+      "h2": {
+        "type": "number",
+        "description": "Entropy of a character when the one before it is known, in bits.",
+        "minimum": 0
+      },
+      "mean_length": {
+        "type": "number",
+        "description": "Mean length of words in characters.",
+        "minimum": 0
+      },
+      "sd_length": {
+        "type": "number",
+        "description": "Standard deviation of word length.",
+        "minimum": 0
+      },
+      "mattr": {
+        "type": "number",
+        "description": "Share of different words in a moving window of 500 words.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "once_share": {
+        "type": "number",
+        "description": "Share of word types that occur once.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "repeat_share": {
+        "type": "number",
+        "description": "Share of neighbouring words that are identical.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "similar_share": {
+        "type": "number",
+        "description": "Share of neighbouring words that differ by one character.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "boundary_information": {
+        "type": "number",
+        "description": "Mutual information across the space in bits, minus the mean of 20 shuffles. Can fall below zero by chance."
+      },
+      "drift": {
+        "type": "number",
+        "description": "Similarity of neighbouring blocks of 500 words minus that of distant blocks."
+      },
+      "line_start": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Divergence between first signs at line starts and elsewhere, minus 20 shuffles. Empty for texts without lines."
+      }
+    }
+  }
+}

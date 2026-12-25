@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "glyph-transitions",
+  "description": "Every pair of neighbouring glyphs inside words, with observed and expected counts.",
+  "x-dataset": "glyph-transitions",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "transliteration",
+    "first",
+    "second"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "transliteration",
+      "first",
+      "second",
+      "observed",
+      "expected",
+      "ratio",
+      "pmi",
+      "next_share",
+      "previous_share"
+    ],
+    "properties": {
+      "transliteration": {
+        "type": "string",
+        "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a).",
+        "enum": [
+          "zl",
+          "it"
+        ]
+      },
+      "first": {
+        "type": "string",
+        "description": "First glyph in EVA. A code such as @152; is a rare sign of extended EVA."
+      },
+      "second": {
+        "type": "string",
+        "description": "Second glyph in EVA. A code such as @152; is a rare sign of extended EVA."
+      },
+      "observed": {
+        "type": "integer",
+        "description": "Number of times the pair occurs.",
+        "minimum": 1
+      },
+      "expected": {
+        "type": "number",
+        "description": "Count expected if both places were independent.",
+        "minimum": 0
+      },
+      "ratio": {
+        "type": "number",
+        "description": "Observed divided by expected. 1 means no association.",
+        "minimum": 0
+      },
+      "pmi": {
+        "type": "number",
+        "description": "Pointwise mutual information in bits, log2 of the ratio."
+      },
+      "next_share": {
+        "type": "number",
+        "description": "Share of pairs with this first glyph that continue with the second.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "previous_share": {
+        "type": "number",
+        "description": "Share of pairs with this second glyph that begin with the first.",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  }
+}

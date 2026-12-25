@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "letter-shares",
+  "description": "Word and letter frequencies of five texts, hidden Markov models with two states, and two networks of the most common words.",
+  "x-dataset": "computing-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "text",
+    "letter"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "text",
+      "letter",
+      "share"
+    ],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "voynichA and voynichB: body text in Currier A and B. latin, italian, english: Caesar, Dante, Genesis (King James)."
+      },
+      "letter": {
+        "type": "string",
+        "description": "Letter. Letters of EVA for Voynich text."
+      },
+      "share": {
+        "type": "number",
+        "description": "Share of all letters. The 26 most common are listed.",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  }
+}

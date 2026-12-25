@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "network-links",
+  "description": "Word and letter frequencies of five texts, hidden Markov models with two states, and two networks of the most common words.",
+  "x-dataset": "computing-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "network",
+    "first",
+    "second"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "network",
+      "first",
+      "second",
+      "value",
+      "chance"
+    ],
+    "properties": {
+      "network": {
+        "type": "string",
+        "description": "next: words that stand side by side on a line. page: words that are frequent on the same pages.",
+        "enum": [
+          "next",
+          "page"
+        ]
+      },
+      "first": {
+        "type": "string",
+        "description": "One word of the pair."
+      },
+      "second": {
+        "type": "string",
+        "description": "The other word. The pair has no direction."
+      },
+      "value": {
+        "type": "number",
+        "description": "next: number of times side by side. page: correlation of the shares over the pages."
+      },
+      "chance": {
+        "type": "number",
+        "description": "Mean of the same value in 200 shuffled texts."
+      }
+    }
+  }
+}

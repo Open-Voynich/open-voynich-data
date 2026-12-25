@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "word-length-by-place",
+  "description": "How far right in the line words with certain signs stand, how words meet at the space, and word length by place.",
+  "x-dataset": "position-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "place"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "place",
+      "words",
+      "mean_length"
+    ],
+    "properties": {
+      "place": {
+        "type": "string",
+        "description": "middle: inside the line. top: first line. first, last: start and end of a line. before, after: next to a drawing.",
+        "enum": [
+          "middle",
+          "top",
+          "first",
+          "last",
+          "before",
+          "after"
+        ]
+      },
+      "words": {
+        "type": "integer",
+        "description": "Words in the group. Each word is in one group only.",
+        "minimum": 0
+      },
+      "mean_length": {
+        "type": "number",
+        "description": "Mean length in signs.",
+        "minimum": 0
+      }
+    }
+  }
+}

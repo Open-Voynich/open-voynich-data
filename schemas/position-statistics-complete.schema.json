@@ -1,0 +1,2760 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "position-statistics-complete",
+  "description": "All results of the experiment.",
+  "x-dataset": "position-statistics",
+  "x-schema-version": "1.0.0",
+  "type": "object",
+  "properties": {
+    "rightward": {
+      "type": "object",
+      "properties": {
+        "sh-ch": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "mean": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "difference": {
+              "type": "number"
+            },
+            "interval": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "midLine": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "n": {
+                    "type": "integer"
+                  },
+                  "mean": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "n",
+                  "mean"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "groups": {
+              "type": "object",
+              "properties": {
+                "section H": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section P": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section B": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section S": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section T": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "hand 1": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "hand 2": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "hand 3": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "language A": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "language B": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "section H",
+                "section P",
+                "section B",
+                "section S",
+                "section T",
+                "hand 1",
+                "hand 2",
+                "hand 3",
+                "language A",
+                "language B"
+              ],
+              "additionalProperties": false
+            },
+            "sheets": {
+              "type": "integer"
+            },
+            "sheetInterval": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "omitted": {
+              "type": "object",
+              "properties": {
+                "C": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "A": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "Z": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "required": [
+                "C",
+                "A",
+                "Z"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "n",
+            "mean",
+            "difference",
+            "interval",
+            "midLine",
+            "groups",
+            "sheets",
+            "sheetInterval",
+            "omitted"
+          ],
+          "additionalProperties": false
+        },
+        "qo-o": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "mean": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "difference": {
+              "type": "number"
+            },
+            "interval": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "midLine": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "n": {
+                    "type": "integer"
+                  },
+                  "mean": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "n",
+                  "mean"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "groups": {
+              "type": "object",
+              "properties": {
+                "section H": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section P": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section B": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section S": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section T": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "hand 1": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "hand 2": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "hand 3": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "language A": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "language B": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "section H",
+                "section P",
+                "section B",
+                "section S",
+                "section T",
+                "hand 1",
+                "hand 2",
+                "hand 3",
+                "language A",
+                "language B"
+              ],
+              "additionalProperties": false
+            },
+            "sheets": {
+              "type": "integer"
+            },
+            "sheetInterval": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "omitted": {
+              "type": "object",
+              "properties": {
+                "C": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "A": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "Z": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "required": [
+                "C",
+                "A",
+                "Z"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "n",
+            "mean",
+            "difference",
+            "interval",
+            "midLine",
+            "groups",
+            "sheets",
+            "sheetInterval",
+            "omitted"
+          ],
+          "additionalProperties": false
+        },
+        "k-t": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "mean": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "difference": {
+              "type": "number"
+            },
+            "interval": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "midLine": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "n": {
+                    "type": "integer"
+                  },
+                  "mean": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "n",
+                  "mean"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "groups": {
+              "type": "object",
+              "properties": {
+                "section H": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section P": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section B": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section S": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "section T": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "corrected": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "interval",
+                        "corrected"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval",
+                    "contrast"
+                  ],
+                  "additionalProperties": false
+                },
+                "hand 1": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "hand 2": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "hand 3": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "language A": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                },
+                "language B": {
+                  "type": "object",
+                  "properties": {
+                    "n": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "difference": {
+                      "type": "number"
+                    },
+                    "interval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "sheets": {
+                      "type": "integer"
+                    },
+                    "sheetInterval": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "n",
+                    "mean",
+                    "difference",
+                    "interval",
+                    "sheets",
+                    "sheetInterval"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "section H",
+                "section P",
+                "section B",
+                "section S",
+                "section T",
+                "hand 1",
+                "hand 2",
+                "hand 3",
+                "language A",
+                "language B"
+              ],
+              "additionalProperties": false
+            },
+            "sheets": {
+              "type": "integer"
+            },
+            "sheetInterval": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "omitted": {
+              "type": "object",
+              "properties": {
+                "C": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "A": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "Z": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "required": [
+                "C",
+                "A",
+                "Z"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "n",
+            "mean",
+            "difference",
+            "interval",
+            "midLine",
+            "groups",
+            "sheets",
+            "sheetInterval",
+            "omitted"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "sh-ch",
+        "qo-o",
+        "k-t"
+      ],
+      "additionalProperties": false
+    },
+    "gallows": {
+      "type": "object",
+      "properties": {
+        "p": {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "integer"
+            },
+            "top": {
+              "type": "integer"
+            },
+            "elsewhere": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "start",
+            "top",
+            "elsewhere"
+          ],
+          "additionalProperties": false
+        },
+        "f": {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "integer"
+            },
+            "top": {
+              "type": "integer"
+            },
+            "elsewhere": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "start",
+            "top",
+            "elsewhere"
+          ],
+          "additionalProperties": false
+        },
+        "k": {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "integer"
+            },
+            "top": {
+              "type": "integer"
+            },
+            "elsewhere": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "start",
+            "top",
+            "elsewhere"
+          ],
+          "additionalProperties": false
+        },
+        "t": {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "integer"
+            },
+            "top": {
+              "type": "integer"
+            },
+            "elsewhere": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "start",
+            "top",
+            "elsewhere"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "p",
+        "f",
+        "k",
+        "t"
+      ],
+      "additionalProperties": false
+    },
+    "starts": {
+      "type": "object",
+      "properties": {
+        "1": {
+          "type": "object",
+          "properties": {
+            "all": {
+              "type": "integer"
+            },
+            "p": {
+              "type": "integer"
+            },
+            "t": {
+              "type": "integer"
+            },
+            "k": {
+              "type": "integer"
+            },
+            "f": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "all",
+            "p",
+            "t",
+            "k",
+            "f"
+          ],
+          "additionalProperties": false
+        },
+        "2": {
+          "type": "object",
+          "properties": {
+            "all": {
+              "type": "integer"
+            },
+            "p": {
+              "type": "integer"
+            },
+            "t": {
+              "type": "integer"
+            },
+            "k": {
+              "type": "integer"
+            },
+            "f": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "all",
+            "p",
+            "t",
+            "k",
+            "f"
+          ],
+          "additionalProperties": false
+        },
+        "3": {
+          "type": "object",
+          "properties": {
+            "all": {
+              "type": "integer"
+            },
+            "p": {
+              "type": "integer"
+            },
+            "t": {
+              "type": "integer"
+            },
+            "k": {
+              "type": "integer"
+            },
+            "f": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "all",
+            "p",
+            "t",
+            "k",
+            "f"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "1",
+        "2",
+        "3"
+      ],
+      "additionalProperties": false
+    },
+    "cohorts": {
+      "type": "object",
+      "properties": {
+        "middle": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "integer"
+            },
+            "mean": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "n",
+            "mean"
+          ],
+          "additionalProperties": false
+        },
+        "top": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "integer"
+            },
+            "mean": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "n",
+            "mean"
+          ],
+          "additionalProperties": false
+        },
+        "first": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "integer"
+            },
+            "mean": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "n",
+            "mean"
+          ],
+          "additionalProperties": false
+        },
+        "last": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "integer"
+            },
+            "mean": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "n",
+            "mean"
+          ],
+          "additionalProperties": false
+        },
+        "before": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "integer"
+            },
+            "mean": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "n",
+            "mean"
+          ],
+          "additionalProperties": false
+        },
+        "after": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "integer"
+            },
+            "mean": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "n",
+            "mean"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "middle",
+        "top",
+        "first",
+        "last",
+        "before",
+        "after"
+      ],
+      "additionalProperties": false
+    },
+    "dy": {
+      "type": "object",
+      "properties": {
+        "before": {
+          "type": "integer"
+        },
+        "middle": {
+          "type": "integer"
+        },
+        "expected": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "before",
+        "middle",
+        "expected"
+      ],
+      "additionalProperties": false
+    },
+    "sample": {
+      "type": "integer"
+    },
+    "breaks": {
+      "type": "object",
+      "properties": {
+        "voynich": {
+          "type": "object",
+          "properties": {
+            "last": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "first": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "counts": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            },
+            "lastTotals": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "firstTotals": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "total": {
+              "type": "integer"
+            },
+            "deviation": {
+              "type": "number"
+            },
+            "sample": {
+              "type": "number"
+            },
+            "chance": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "last",
+            "first",
+            "counts",
+            "lastTotals",
+            "firstTotals",
+            "total",
+            "deviation",
+            "sample",
+            "chance"
+          ],
+          "additionalProperties": false
+        },
+        "voynichA": {
+          "type": "object",
+          "properties": {
+            "last": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "first": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "counts": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            },
+            "lastTotals": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "firstTotals": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "total": {
+              "type": "integer"
+            },
+            "deviation": {
+              "type": "number"
+            },
+            "sample": {
+              "type": "number"
+            },
+            "chance": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "last",
+            "first",
+            "counts",
+            "lastTotals",
+            "firstTotals",
+            "total",
+            "deviation",
+            "sample",
+            "chance"
+          ],
+          "additionalProperties": false
+        },
+        "voynichB": {
+          "type": "object",
+          "properties": {
+            "last": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "first": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "counts": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            },
+            "lastTotals": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "firstTotals": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "total": {
+              "type": "integer"
+            },
+            "deviation": {
+              "type": "number"
+            },
+            "sample": {
+              "type": "number"
+            },
+            "chance": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "last",
+            "first",
+            "counts",
+            "lastTotals",
+            "firstTotals",
+            "total",
+            "deviation",
+            "sample",
+            "chance"
+          ],
+          "additionalProperties": false
+        },
+        "timm": {
+          "type": "object",
+          "properties": {
+            "total": {
+              "type": "integer"
+            },
+            "deviation": {
+              "type": "number"
+            },
+            "sample": {
+              "type": "number"
+            },
+            "chance": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "total",
+            "deviation",
+            "sample",
+            "chance"
+          ],
+          "additionalProperties": false
+        },
+        "italian": {
+          "type": "object",
+          "properties": {
+            "total": {
+              "type": "integer"
+            },
+            "deviation": {
+              "type": "number"
+            },
+            "sample": {
+              "type": "number"
+            },
+            "chance": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "total",
+            "deviation",
+            "sample",
+            "chance"
+          ],
+          "additionalProperties": false
+        },
+        "english": {
+          "type": "object",
+          "properties": {
+            "total": {
+              "type": "integer"
+            },
+            "deviation": {
+              "type": "number"
+            },
+            "sample": {
+              "type": "number"
+            },
+            "chance": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "total",
+            "deviation",
+            "sample",
+            "chance"
+          ],
+          "additionalProperties": false
+        },
+        "latin": {
+          "type": "object",
+          "properties": {
+            "total": {
+              "type": "integer"
+            },
+            "deviation": {
+              "type": "number"
+            },
+            "sample": {
+              "type": "number"
+            },
+            "chance": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "total",
+            "deviation",
+            "sample",
+            "chance"
+          ],
+          "additionalProperties": false
+        },
+        "finnish": {
+          "type": "object",
+          "properties": {
+            "total": {
+              "type": "integer"
+            },
+            "deviation": {
+              "type": "number"
+            },
+            "sample": {
+              "type": "number"
+            },
+            "chance": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "total",
+            "deviation",
+            "sample",
+            "chance"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "voynich",
+        "voynichA",
+        "voynichB",
+        "timm",
+        "italian",
+        "english",
+        "latin",
+        "finnish"
+      ],
+      "additionalProperties": false
+    },
+    "neighbours": {
+      "type": "object",
+      "properties": {
+        "same": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "similar": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        }
+      },
+      "required": [
+        "same",
+        "similar"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "rightward",
+    "gallows",
+    "starts",
+    "cohorts",
+    "dy",
+    "sample",
+    "breaks",
+    "neighbours"
+  ],
+  "additionalProperties": false
+}

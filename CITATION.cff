@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the version that you used."
+type: dataset
+title: "Open Voynich Data"
+version: 1.0.0
+date-released: 2026-12-24
+license: CC-BY-4.0
+url: "https://openvoynich.com"
+repository: "https://github.com/Open-Voynich/open-voynich-data"
+authors:
+  - family-names: "Tsai"
+    given-names: "Pei-Hsuan"
+preferred-citation:
+  type: data
+  title: "Open Voynich Data"
+  authors:
+    - family-names: "Tsai"
+      given-names: "Pei-Hsuan"
+  publisher:
+    name: "Open Voynich"
+  version: 1.0.0
+  year: 2026
+  url: "https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0"
+keywords:
+  - Voynich Manuscript
+  - Beinecke MS 408
+  - open data

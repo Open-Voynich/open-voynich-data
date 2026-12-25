@@ -1,0 +1,2990 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Open Voynich Data",
+  "version": "1.0.0",
+  "publicationStatus": "published",
+  "publishedAt": "2026-12-24",
+  "contentDigest": "5095cb61ebdbf71604678dd47f9c5a0c45823f7ffc08d8229b4f0d868e32352b",
+  "author": "Pei-Hsuan Tsai",
+  "publisher": "Open Voynich",
+  "website": "https://openvoynich.com",
+  "repository": "https://github.com/Open-Voynich/open-voynich-data",
+  "releaseUrl": "https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+  "datasets": [
+    {
+      "id": "glyph-frequencies",
+      "title": "Glyph frequency statistics",
+      "description": "Count, share, rank and spread over pages of every glyph in two transliterations.",
+      "purpose": "How often each glyph occurs, for work on the writing system and as a baseline for models.",
+      "category": "glyphs",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 239,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "Body text of ZL (226 folio sides) and IT (225 folio sides, without fRos and f116v).",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "IT 2a, transliteration by Takeshi Takahashi, file by René Zandbergen",
+          "url": "https://www.voynich.nu/data/IT2a-n.txt",
+          "licence": "CC0-1.0"
+        }
+      ],
+      "methodology": "Counted by the engine of the Glyph Atlas with its default settings. The units ch, sh, cth, ckh, cph and cfh are one glyph each. A doubtful space divides words. An uncertain reading counts as its first alternative. Illegible glyphs are never counted. Special writing, such as month names, key-like sequences and marginalia, is left out.",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "Two transliterations of one page are two readings of one text, not two samples. Never add them up.",
+        "What counts as one glyph is a convention. Another division gives other numbers."
+      ],
+      "citation": "Tsai, P.-H. (2026). Glyph frequency statistics (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "glyph-positions",
+        "glyph-transitions"
+      ],
+      "research": [
+        "/lab/glyph-atlas"
+      ],
+      "fingerprint": "0330463ca2017371",
+      "dataDigest": "14361bb2de56d34509e5321b378c3a88f4028884b8dd946dd64619e9ef9ca03d",
+      "schemaDigest": "98926da76a1c2bd3f8887faee235d8ef1aeaf78d2d1621cc78bceb46289c5575",
+      "tables": [
+        {
+          "name": "glyph-frequencies",
+          "key": [
+            "transliteration",
+            "glyph"
+          ],
+          "columns": [
+            {
+              "name": "transliteration",
+              "type": "string",
+              "nullable": false,
+              "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a)."
+            },
+            {
+              "name": "glyph",
+              "type": "string",
+              "nullable": false,
+              "description": "Glyph in EVA. A code such as @152; is a rare sign of extended EVA."
+            },
+            {
+              "name": "count",
+              "type": "integer",
+              "nullable": false,
+              "description": "Number of counted glyphs."
+            },
+            {
+              "name": "share",
+              "type": "number",
+              "nullable": false,
+              "description": "Count divided by all counted glyphs of the transliteration."
+            },
+            {
+              "name": "per_1000",
+              "type": "number",
+              "nullable": false,
+              "description": "Count per 1,000 counted glyphs."
+            },
+            {
+              "name": "rank",
+              "type": "integer",
+              "nullable": false,
+              "description": "Position by count. Ties are ordered by EVA code."
+            },
+            {
+              "name": "cumulative_share",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of this glyph and all more frequent ones together."
+            },
+            {
+              "name": "pages",
+              "type": "integer",
+              "nullable": false,
+              "description": "Folio sides with this glyph."
+            },
+            {
+              "name": "uncertain",
+              "type": "integer",
+              "nullable": false,
+              "description": "Counts that come from an uncertain reading. IT marks none."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "glyph-frequencies.csv",
+          "path": "glyphs/glyph-frequencies/glyph-frequencies.csv",
+          "size": 19558,
+          "sha256": "4e3a60ff978d0e30a15b2dadb00406255f8ccb5fccbd89c740ad7b6547511208",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "glyph-frequencies",
+          "recordCount": 239,
+          "schema": "schemas/glyph-frequencies.schema.json",
+          "description": "glyph-frequencies: 9 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/glyphs/glyph-frequencies/glyph-frequencies.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/glyphs/glyph-frequencies/glyph-frequencies.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "glyph-frequencies.json",
+          "path": "glyphs/glyph-frequencies/glyph-frequencies.json",
+          "size": 44814,
+          "sha256": "e51aedd084452282cf3987ac8fa1eb5200b38ff67e7fb1942061002ceec8d258",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "glyph-frequencies",
+          "recordCount": 239,
+          "schema": "schemas/glyph-frequencies.schema.json",
+          "description": "glyph-frequencies: 9 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/glyphs/glyph-frequencies/glyph-frequencies.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/glyphs/glyph-frequencies/glyph-frequencies.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "glyph-positions",
+      "title": "Glyph positions in the word",
+      "description": "How often each glyph is the first, a middle, the last or the only glyph of a word.",
+      "purpose": "Where in a word each glyph stands. Many glyphs have a strong preference.",
+      "category": "glyphs",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 239,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "Body text of ZL (226 folio sides) and IT (225 folio sides, without fRos and f116v).",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "IT 2a, transliteration by Takeshi Takahashi, file by René Zandbergen",
+          "url": "https://www.voynich.nu/data/IT2a-n.txt",
+          "licence": "CC0-1.0"
+        }
+      ],
+      "methodology": "Counted by the engine of the Glyph Atlas with its default settings. The units ch, sh, cth, ckh, cph and cfh are one glyph each. A doubtful space divides words. An uncertain reading counts as its first alternative. Illegible glyphs are never counted. Special writing, such as month names, key-like sequences and marginalia, is left out.",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "Two transliterations of one page are two readings of one text, not two samples. Never add them up.",
+        "Word limits depend on spaces, which are often doubtful."
+      ],
+      "citation": "Tsai, P.-H. (2026). Glyph positions in the word (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "glyph-frequencies",
+        "position-statistics"
+      ],
+      "research": [
+        "/lab/glyph-atlas"
+      ],
+      "fingerprint": "01dac95551144602",
+      "dataDigest": "79f224493727b914d5b7e868dee3e2be235310537d3e2199bd071ccb8aebae2c",
+      "schemaDigest": "724e3408c6d10c918cd30a1ecca7fd4c54bf98e74d1454276bfea72c39c6a9c6",
+      "tables": [
+        {
+          "name": "glyph-positions",
+          "key": [
+            "transliteration",
+            "glyph"
+          ],
+          "columns": [
+            {
+              "name": "transliteration",
+              "type": "string",
+              "nullable": false,
+              "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a)."
+            },
+            {
+              "name": "glyph",
+              "type": "string",
+              "nullable": false,
+              "description": "Glyph in EVA. A code such as @152; is a rare sign of extended EVA."
+            },
+            {
+              "name": "total",
+              "type": "integer",
+              "nullable": false,
+              "description": "All counted cases. Equal to count in glyph-frequencies."
+            },
+            {
+              "name": "initial",
+              "type": "integer",
+              "nullable": false,
+              "description": "First glyph of a word of two or more."
+            },
+            {
+              "name": "medial",
+              "type": "integer",
+              "nullable": false,
+              "description": "Neither first nor last."
+            },
+            {
+              "name": "final",
+              "type": "integer",
+              "nullable": false,
+              "description": "Last glyph of a word of two or more."
+            },
+            {
+              "name": "single",
+              "type": "integer",
+              "nullable": false,
+              "description": "The only glyph of a word."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "glyph-positions.csv",
+          "path": "glyphs/glyph-positions/glyph-positions.csv",
+          "size": 4994,
+          "sha256": "22b064c6dd586a2569a34077f494e15392215b993a72823386e7426d583f407f",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "glyph-positions",
+          "recordCount": 239,
+          "schema": "schemas/glyph-positions.schema.json",
+          "description": "glyph-positions: 7 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/glyphs/glyph-positions/glyph-positions.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/glyphs/glyph-positions/glyph-positions.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "glyph-positions.json",
+          "path": "glyphs/glyph-positions/glyph-positions.json",
+          "size": 23344,
+          "sha256": "2a71c1d9fd3b99ec3aa9e0ea40e5d6a69c45622eeaeb18a622d233b42bfe1935",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "glyph-positions",
+          "recordCount": 239,
+          "schema": "schemas/glyph-positions.schema.json",
+          "description": "glyph-positions: 7 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/glyphs/glyph-positions/glyph-positions.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/glyphs/glyph-positions/glyph-positions.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "glyph-transitions",
+      "title": "Glyph pair statistics",
+      "description": "Every pair of neighbouring glyphs inside words, with observed and expected counts.",
+      "purpose": "Which glyphs follow each other inside a word, compared with chance.",
+      "category": "glyphs",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 1255,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "Body text of ZL (226 folio sides) and IT (225 folio sides, without fRos and f116v).",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "IT 2a, transliteration by Takeshi Takahashi, file by René Zandbergen",
+          "url": "https://www.voynich.nu/data/IT2a-n.txt",
+          "licence": "CC0-1.0"
+        }
+      ],
+      "methodology": "Counted by the engine of the Glyph Atlas with its default settings. The units ch, sh, cth, ckh, cph and cfh are one glyph each. A doubtful space divides words. An uncertain reading counts as its first alternative. Illegible glyphs are never counted. Special writing, such as month names, key-like sequences and marginalia, is left out. Expected counts assume that both places are independent: row total times column total, divided by all pairs. Pairs that never occur are not listed.",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "Two transliterations of one page are two readings of one text, not two samples. Never add them up.",
+        "Ratio and PMI are unstable when the expected count is small.",
+        "A pair is a statistical association between neighbours, not a grammatical or phonetic relation."
+      ],
+      "citation": "Tsai, P.-H. (2026). Glyph pair statistics (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "glyph-frequencies",
+        "glyph-positions"
+      ],
+      "research": [
+        "/lab/glyph-atlas"
+      ],
+      "fingerprint": "0c611925bd104aad",
+      "dataDigest": "18003d40d790e6ac2124b4ff7c62eb709625aad7280de1d93faeef96f28384d5",
+      "schemaDigest": "00bd0a1501b56aa9c262c9a6ecca4287c316d2ef49e04e3939d32fd5573de64c",
+      "tables": [
+        {
+          "name": "glyph-transitions",
+          "key": [
+            "transliteration",
+            "first",
+            "second"
+          ],
+          "columns": [
+            {
+              "name": "transliteration",
+              "type": "string",
+              "nullable": false,
+              "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a)."
+            },
+            {
+              "name": "first",
+              "type": "string",
+              "nullable": false,
+              "description": "First glyph in EVA. A code such as @152; is a rare sign of extended EVA."
+            },
+            {
+              "name": "second",
+              "type": "string",
+              "nullable": false,
+              "description": "Second glyph in EVA. A code such as @152; is a rare sign of extended EVA."
+            },
+            {
+              "name": "observed",
+              "type": "integer",
+              "nullable": false,
+              "description": "Number of times the pair occurs."
+            },
+            {
+              "name": "expected",
+              "type": "number",
+              "nullable": false,
+              "description": "Count expected if both places were independent."
+            },
+            {
+              "name": "ratio",
+              "type": "number",
+              "nullable": false,
+              "description": "Observed divided by expected. 1 means no association."
+            },
+            {
+              "name": "pmi",
+              "type": "number",
+              "nullable": false,
+              "description": "Pointwise mutual information in bits, log2 of the ratio."
+            },
+            {
+              "name": "next_share",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of pairs with this first glyph that continue with the second."
+            },
+            {
+              "name": "previous_share",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of pairs with this second glyph that begin with the first."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "glyph-transitions.csv",
+          "path": "glyphs/glyph-transitions/glyph-transitions.csv",
+          "size": 132826,
+          "sha256": "2c0a65f452c8b6c1c607a67dac49c606f27c8838be3a8de309df7ebb3d30d64b",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "glyph-transitions",
+          "recordCount": 1255,
+          "schema": "schemas/glyph-transitions.schema.json",
+          "description": "glyph-transitions: 9 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/glyphs/glyph-transitions/glyph-transitions.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/glyphs/glyph-transitions/glyph-transitions.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "glyph-transitions.json",
+          "path": "glyphs/glyph-transitions/glyph-transitions.json",
+          "size": 270796,
+          "sha256": "2a04303ea7e66cf2fcad2c49fd6c4c98742ff75dc4dd62c82b0e60bd2e841c3f",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "glyph-transitions",
+          "recordCount": 1255,
+          "schema": "schemas/glyph-transitions.schema.json",
+          "description": "glyph-transitions: 9 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/glyphs/glyph-transitions/glyph-transitions.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/glyphs/glyph-transitions/glyph-transitions.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "word-frequencies",
+      "title": "Word frequency statistics",
+      "description": "Every transcribed word with its count, length and number of pages.",
+      "purpose": "The vocabulary of the manuscript with counts, for tests of word statistics.",
+      "category": "linguistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 16245,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "Body text of ZL (226 folio sides) and IT (225 folio sides, without fRos and f116v).",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "IT 2a, transliteration by Takeshi Takahashi, file by René Zandbergen",
+          "url": "https://www.voynich.nu/data/IT2a-n.txt",
+          "licence": "CC0-1.0"
+        }
+      ],
+      "methodology": "Counted by the engine of the Glyph Atlas with its default settings. The units ch, sh, cth, ckh, cph and cfh are one glyph each. A doubtful space divides words. An uncertain reading counts as its first alternative. Illegible glyphs are never counted. Special writing, such as month names, key-like sequences and marginalia, is left out.",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "Two transliterations of one page are two readings of one text, not two samples. Never add them up.",
+        "A transcribed word is the text between two spaces. Whether it is a word of a language is not known.",
+        "The list gives no order of words. The text cannot be rebuilt from it."
+      ],
+      "citation": "Tsai, P.-H. (2026). Word frequency statistics (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "glyph-frequencies",
+        "page-statistics",
+        "word-group-statistics"
+      ],
+      "research": [
+        "/lab/glyph-atlas"
+      ],
+      "fingerprint": "90bca169b4fb33b8",
+      "dataDigest": "0f8764085fe25dcf5f13c4467fc36b2451112ae505f2b5149367aad4e6968baa",
+      "schemaDigest": "fce7231bcf651a358ad2e232bd40ee231d98b680259fdf9f2cf789a80abc6010",
+      "tables": [
+        {
+          "name": "word-frequencies",
+          "key": [
+            "transliteration",
+            "word"
+          ],
+          "columns": [
+            {
+              "name": "transliteration",
+              "type": "string",
+              "nullable": false,
+              "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a)."
+            },
+            {
+              "name": "word",
+              "type": "string",
+              "nullable": false,
+              "description": "Transcribed word in EVA."
+            },
+            {
+              "name": "count",
+              "type": "integer",
+              "nullable": false,
+              "description": "Number of occurrences."
+            },
+            {
+              "name": "length",
+              "type": "integer",
+              "nullable": false,
+              "description": "Length in glyphs."
+            },
+            {
+              "name": "pages",
+              "type": "integer",
+              "nullable": false,
+              "description": "Folio sides with this word."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "word-frequencies.csv",
+          "path": "linguistics/word-frequencies/word-frequencies.csv",
+          "size": 270098,
+          "sha256": "b5e032f550dd8cc3fb696614c62e88bd5a9bf721b05856941c66201005e6cd59",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "word-frequencies",
+          "recordCount": 16245,
+          "schema": "schemas/word-frequencies.schema.json",
+          "description": "word-frequencies: 5 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-frequencies/word-frequencies.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-frequencies/word-frequencies.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "word-frequencies.json",
+          "path": "linguistics/word-frequencies/word-frequencies.json",
+          "size": 1196026,
+          "sha256": "530556e668aeb494ee053e3de05e848ea172f3b8ddf79fabbe0d0cd2ea34958f",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "word-frequencies",
+          "recordCount": 16245,
+          "schema": "schemas/word-frequencies.schema.json",
+          "description": "word-frequencies: 5 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-frequencies/word-frequencies.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-frequencies/word-frequencies.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "page-statistics",
+      "title": "Page statistics",
+      "description": "Lines, words, glyphs and entropy of every folio side, with quire, section, Currier language and scribe.",
+      "purpose": "One row for each folio side: how much text it has and where it belongs in the book.",
+      "category": "manuscript",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 452,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "Body text of ZL (226 folio sides) and IT (225 folio sides, without fRos and f116v).",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "IT 2a, transliteration by Takeshi Takahashi, file by René Zandbergen",
+          "url": "https://www.voynich.nu/data/IT2a-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "Davis, L. F. (2020). How many glyphs and how many scribes? Manuscript Studies 5(1). Scribe labels, as recorded in ZL 3b",
+          "url": "https://doi.org/10.1353/mns.2020.0011",
+          "licence": null
+        }
+      ],
+      "methodology": "Counted by the engine of the Glyph Atlas with its default settings. The units ch, sh, cth, ckh, cph and cfh are one glyph each. A doubtful space divides words. An uncertain reading counts as its first alternative. Illegible glyphs are never counted. Special writing, such as month names, key-like sequences and marginalia, is left out.",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "Two transliterations of one page are two readings of one text, not two samples. Never add them up.",
+        "Section, Currier language and scribe overlap strongly. A difference between two sections may come from any of them.",
+        "Quire, section, language and scribe are published judgements, copied from ZL 3b. Open Voynich did not make them.",
+        "Entropy grows with the amount of text. Do not compare pages of different length by it."
+      ],
+      "citation": "Tsai, P.-H. (2026). Page statistics (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "line-statistics",
+        "scribe-statistics"
+      ],
+      "research": [
+        "/lab/glyph-atlas"
+      ],
+      "fingerprint": "af3ad7d9f4dc9670",
+      "dataDigest": "c0552b10e63b2dcd32025bafe8acfbd7844f94485ac5cc83bf1ee8a347d69178",
+      "schemaDigest": "b06a3087b17e22b95bcb5114d4ef719bbfe22930bc20fb91608bd4db59668a97",
+      "tables": [
+        {
+          "name": "page-statistics",
+          "key": [
+            "transliteration",
+            "page"
+          ],
+          "columns": [
+            {
+              "name": "transliteration",
+              "type": "string",
+              "nullable": false,
+              "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a)."
+            },
+            {
+              "name": "page",
+              "type": "string",
+              "nullable": false,
+              "description": "Folio side in the notation of ZL 3b, such as f1r. Panels of a foldout count separately."
+            },
+            {
+              "name": "position",
+              "type": "integer",
+              "nullable": false,
+              "description": "Place in the order of the file, from 1."
+            },
+            {
+              "name": "quire",
+              "type": "string",
+              "nullable": true,
+              "description": "Quire letter, A to T without P and R. A is quire 1."
+            },
+            {
+              "name": "section",
+              "type": "string",
+              "nullable": true,
+              "description": "Section by illustration: H herbal, P pharmaceutical, B biological, A astronomical, C cosmological, Z zodiac, S stars, T text only."
+            },
+            {
+              "name": "currier_language",
+              "type": "string",
+              "nullable": true,
+              "description": "Currier language, A or B. Empty if not classified."
+            },
+            {
+              "name": "scribe",
+              "type": "string",
+              "nullable": true,
+              "description": "Scribe after Davis (2020), 1 to 5. @ means more than one. Empty if not classified."
+            },
+            {
+              "name": "lines",
+              "type": "integer",
+              "nullable": false,
+              "description": "Lines, labels and rings of body text."
+            },
+            {
+              "name": "words",
+              "type": "integer",
+              "nullable": false,
+              "description": "Words with every glyph legible."
+            },
+            {
+              "name": "incomplete_words",
+              "type": "integer",
+              "nullable": false,
+              "description": "Words with an illegible glyph. They are not in words."
+            },
+            {
+              "name": "glyphs",
+              "type": "integer",
+              "nullable": false,
+              "description": "Counted glyphs."
+            },
+            {
+              "name": "illegible_glyphs",
+              "type": "integer",
+              "nullable": false,
+              "description": "Illegible glyphs. They are not in glyphs."
+            },
+            {
+              "name": "word_types",
+              "type": "integer",
+              "nullable": false,
+              "description": "Different complete words on the page."
+            },
+            {
+              "name": "glyph_types",
+              "type": "integer",
+              "nullable": false,
+              "description": "Different glyphs on the page."
+            },
+            {
+              "name": "entropy",
+              "type": "number",
+              "nullable": true,
+              "description": "Entropy of the glyphs of the page in bits per glyph. Empty without text."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "page-statistics.csv",
+          "path": "manuscript/page-statistics/page-statistics.csv",
+          "size": 26864,
+          "sha256": "bf095b9550ba3914c814a0f7a96b2d58ac1e94d6490eb802918a183db0c0cff6",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "page-statistics",
+          "recordCount": 452,
+          "schema": "schemas/page-statistics.schema.json",
+          "description": "page-statistics: 15 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/manuscript/page-statistics/page-statistics.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/manuscript/page-statistics/page-statistics.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "page-statistics.json",
+          "path": "manuscript/page-statistics/page-statistics.json",
+          "size": 115881,
+          "sha256": "e4bef4d3bb5070bd1d1f1cd878bdb962358fd132bf1ad275c1ceec6a47029ae4",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "page-statistics",
+          "recordCount": 452,
+          "schema": "schemas/page-statistics.schema.json",
+          "description": "page-statistics: 15 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/manuscript/page-statistics/page-statistics.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/manuscript/page-statistics/page-statistics.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "line-statistics",
+      "title": "Line statistics",
+      "description": "Words and glyphs of every line, with its place on the page and in the paragraph. No text.",
+      "purpose": "One row for each line of text, for work on lines and paragraphs as units.",
+      "category": "linguistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 10600,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "Body text of ZL (226 folio sides) and IT (225 folio sides, without fRos and f116v).",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "IT 2a, transliteration by Takeshi Takahashi, file by René Zandbergen",
+          "url": "https://www.voynich.nu/data/IT2a-n.txt",
+          "licence": "CC0-1.0"
+        }
+      ],
+      "methodology": "Counted by the engine of the Glyph Atlas with its default settings. The units ch, sh, cth, ckh, cph and cfh are one glyph each. A doubtful space divides words. An uncertain reading counts as its first alternative. Illegible glyphs are never counted. Special writing, such as month names, key-like sequences and marginalia, is left out. Here lines of special writing are kept and marked.",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "Two transliterations of one page are two readings of one text, not two samples. Never add them up.",
+        "Lines of special writing are listed with special = true. The other datasets leave them out.",
+        "Paragraph limits are marks of the transcribers."
+      ],
+      "citation": "Tsai, P.-H. (2026). Line statistics (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "page-statistics",
+        "position-statistics"
+      ],
+      "research": [
+        "/lab/glyph-atlas"
+      ],
+      "fingerprint": "f988cb00412499c0",
+      "dataDigest": "2cb868a242c97a39753224e7b33fdae2d7ce5965c1f519b48286a9ac07fa3ca6",
+      "schemaDigest": "f63da32a312abb955cd1fec21cae3d94be716c9a150b39262abbd89113ffc173",
+      "tables": [
+        {
+          "name": "line-statistics",
+          "key": [
+            "transliteration",
+            "page",
+            "line"
+          ],
+          "columns": [
+            {
+              "name": "transliteration",
+              "type": "string",
+              "nullable": false,
+              "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a)."
+            },
+            {
+              "name": "page",
+              "type": "string",
+              "nullable": false,
+              "description": "Folio side in the notation of ZL 3b, such as f1r. Panels of a foldout count separately."
+            },
+            {
+              "name": "line",
+              "type": "integer",
+              "nullable": false,
+              "description": "Number of the line in the transliteration, by page."
+            },
+            {
+              "name": "type",
+              "type": "string",
+              "nullable": false,
+              "description": "Kind of text in IVTFF: P paragraph, L label, C circle, R radius, with a second letter for details."
+            },
+            {
+              "name": "paragraph",
+              "type": "integer",
+              "nullable": true,
+              "description": "Number of the paragraph on the page. Empty outside paragraphs."
+            },
+            {
+              "name": "paragraph_position",
+              "type": "string",
+              "nullable": true,
+              "description": "Place of the line in its paragraph. only: a paragraph of one line."
+            },
+            {
+              "name": "special",
+              "type": "boolean",
+              "nullable": false,
+              "description": "Special writing, left out of the other datasets."
+            },
+            {
+              "name": "words",
+              "type": "integer",
+              "nullable": false,
+              "description": "Words with every glyph legible."
+            },
+            {
+              "name": "incomplete_words",
+              "type": "integer",
+              "nullable": false,
+              "description": "Words with an illegible glyph. They are not in words."
+            },
+            {
+              "name": "glyphs",
+              "type": "integer",
+              "nullable": false,
+              "description": "Counted glyphs."
+            },
+            {
+              "name": "illegible_glyphs",
+              "type": "integer",
+              "nullable": false,
+              "description": "Illegible glyphs. They are not in glyphs."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "line-statistics.csv",
+          "path": "linguistics/line-statistics/line-statistics.csv",
+          "size": 383988,
+          "sha256": "24a140d03ed51276bfd30b5eabfcf62d7c8ac6e9f81dea343f5b243cc8de4d44",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "line-statistics",
+          "recordCount": 10600,
+          "schema": "schemas/line-statistics.schema.json",
+          "description": "line-statistics: 11 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/line-statistics/line-statistics.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/line-statistics/line-statistics.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "line-statistics.json",
+          "path": "linguistics/line-statistics/line-statistics.json",
+          "size": 1966866,
+          "sha256": "0d914eb8d25bc1c64bc908fe0324653d473bd01153103cf48cf67520a27a4f8c",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "line-statistics",
+          "recordCount": 10600,
+          "schema": "schemas/line-statistics.schema.json",
+          "description": "line-statistics: 11 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/line-statistics/line-statistics.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/line-statistics/line-statistics.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "generated-text-statistics",
+      "title": "Statistics of generated and real texts",
+      "description": "Eleven measures of 14 texts of 10,000 words: Voynich text, natural languages, a cipher and generated texts.",
+      "purpose": "Compare the Voynich text with languages, a cipher and mechanical text on equal terms.",
+      "category": "linguistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 210,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "14 texts, 7 real or published and 7 generated.",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "Project Gutenberg: Caesar (218), Dante (1012), King James Bible (10), Kalevala (7000)",
+          "url": "https://www.gutenberg.org/",
+          "licence": null
+        },
+        {
+          "title": "Greshko, M. A. (2025). The Naibbe cipher. Cryptologia. Program under the MIT licence",
+          "url": "https://doi.org/10.1080/01611194.2025.2566408",
+          "licence": "MIT"
+        },
+        {
+          "title": "Timm, T. Self-citation text generator. Program and text under the MIT licence",
+          "url": "https://github.com/TorstenTimm/SelfCitationTextgenerator",
+          "licence": "MIT"
+        }
+      ],
+      "methodology": "Every text has exactly 10,000 words. Generated texts use fixed seeds. The table gives the text of seed 1, and the ranges give the lowest and highest of ten seeds. The Naibbe cipher is a reproduction of its core rule. Table and grille and self-citation are simplified demonstrations.",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "The analysis is exploratory work of Open Voynich and has not been peer reviewed.",
+        "Values are rounded to five significant digits, as in the published figures of the topic.",
+        "Similar values do not show how the manuscript was made. The grille and self-citation texts come from our simplified versions, not from the published methods.",
+        "Only four natural texts, two of them verse."
+      ],
+      "citation": "Tsai, P.-H. (2026). Statistics of generated and real texts (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "word-group-statistics"
+      ],
+      "research": [
+        "/discoveries/language-cipher-or-gibberish"
+      ],
+      "fingerprint": "9d9cda4b6cfe2eb5",
+      "dataDigest": "2c8c16fcbca122b7218f191a4203e3f63ceeb1bd75fc7088d3e354aef2bee997",
+      "schemaDigest": "20ebc06a3bcdcd1ca535e9baed449639f72c7ddf790d70a3e1ae7713f168d611",
+      "tables": [
+        {
+          "name": "text-measures",
+          "key": [
+            "text"
+          ],
+          "columns": [
+            {
+              "name": "text",
+              "type": "string",
+              "nullable": false,
+              "description": "voynichA and voynichB: first 10,000 words of body text in Currier A and B. latin, italian, english, finnish: Caesar, Dante, Genesis (King James), Kalevala. timm: text published by Timm with his own generator. The others are generated."
+            },
+            {
+              "name": "kind",
+              "type": "string",
+              "nullable": false,
+              "description": "sample: a real or published text. generated: made by a program of this project."
+            },
+            {
+              "name": "made_from",
+              "type": "string",
+              "nullable": true,
+              "description": "Text that the generator started from. Empty for samples."
+            },
+            {
+              "name": "words",
+              "type": "integer",
+              "nullable": false,
+              "description": "Length of the text in words."
+            },
+            {
+              "name": "word_types",
+              "type": "integer",
+              "nullable": false,
+              "description": "Different words."
+            },
+            {
+              "name": "h1",
+              "type": "number",
+              "nullable": false,
+              "description": "Entropy of single characters in bits, with the space as a character."
+            },
+            {
+              "name": "h2",
+              "type": "number",
+              "nullable": false,
+              "description": "Entropy of a character when the one before it is known, in bits."
+            },
+            {
+              "name": "mean_length",
+              "type": "number",
+              "nullable": false,
+              "description": "Mean length of words in characters."
+            },
+            {
+              "name": "sd_length",
+              "type": "number",
+              "nullable": false,
+              "description": "Standard deviation of word length."
+            },
+            {
+              "name": "mattr",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of different words in a moving window of 500 words."
+            },
+            {
+              "name": "once_share",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of word types that occur once."
+            },
+            {
+              "name": "repeat_share",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of neighbouring words that are identical."
+            },
+            {
+              "name": "similar_share",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of neighbouring words that differ by one character."
+            },
+            {
+              "name": "boundary_information",
+              "type": "number",
+              "nullable": false,
+              "description": "Mutual information across the space in bits, minus the mean of 20 shuffles. Can fall below zero by chance."
+            },
+            {
+              "name": "drift",
+              "type": "number",
+              "nullable": false,
+              "description": "Similarity of neighbouring blocks of 500 words minus that of distant blocks."
+            },
+            {
+              "name": "line_start",
+              "type": "number",
+              "nullable": true,
+              "description": "Divergence between first signs at line starts and elsewhere, minus 20 shuffles. Empty for texts without lines."
+            }
+          ]
+        },
+        {
+          "name": "word-length-distribution",
+          "key": [
+            "text",
+            "length"
+          ],
+          "columns": [
+            {
+              "name": "text",
+              "type": "string",
+              "nullable": false,
+              "description": "voynichA and voynichB: first 10,000 words of body text in Currier A and B. latin, italian, english, finnish: Caesar, Dante, Genesis (King James), Kalevala. timm: text published by Timm with his own generator. The others are generated."
+            },
+            {
+              "name": "length",
+              "type": "integer",
+              "nullable": false,
+              "description": "Word length in characters. 14 stands for 14 or more."
+            },
+            {
+              "name": "share",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of words with this length."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "text-measures.csv",
+          "path": "linguistics/generated-text-statistics/text-measures.csv",
+          "size": 1828,
+          "sha256": "1d4169a204e3065247bcd2c35e102faedc1f3e72a303b7d8d362d975fbd744f0",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "text-measures",
+          "recordCount": 14,
+          "schema": "schemas/text-measures.schema.json",
+          "description": "text-measures: 16 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/generated-text-statistics/text-measures.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/generated-text-statistics/text-measures.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "text-measures.json",
+          "path": "linguistics/generated-text-statistics/text-measures.json",
+          "size": 4346,
+          "sha256": "acaec59e768b66a6208f3e6c902e52ce998378cdcd4e9272a00637595df1d267",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "text-measures",
+          "recordCount": 14,
+          "schema": "schemas/text-measures.schema.json",
+          "description": "text-measures: 16 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/generated-text-statistics/text-measures.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/generated-text-statistics/text-measures.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "word-length-distribution.csv",
+          "path": "linguistics/generated-text-statistics/word-length-distribution.csv",
+          "size": 3556,
+          "sha256": "b64d4c06550c2a751f162a9b8fc42f9785bff11b8c05e6270a1cd03844c5734e",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "word-length-distribution",
+          "recordCount": 196,
+          "schema": "schemas/word-length-distribution.schema.json",
+          "description": "word-length-distribution: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/generated-text-statistics/word-length-distribution.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/generated-text-statistics/word-length-distribution.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "word-length-distribution.json",
+          "path": "linguistics/generated-text-statistics/word-length-distribution.json",
+          "size": 9225,
+          "sha256": "7842f32f25d599cec7f61660b3e39832f5a7a43a78be4d9d3dc35b95b983eb49",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "word-length-distribution",
+          "recordCount": 196,
+          "schema": "schemas/word-length-distribution.schema.json",
+          "description": "word-length-distribution: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/generated-text-statistics/word-length-distribution.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/generated-text-statistics/word-length-distribution.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "generated-text-statistics-complete.json",
+          "path": "linguistics/generated-text-statistics/generated-text-statistics-complete.json",
+          "size": 7156,
+          "sha256": "e754d5bc37d8a0a6a2fd1041980bf6d5c1da341ab31d8665df38a3983367b8a3",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": null,
+          "recordCount": null,
+          "schema": "schemas/generated-text-statistics-complete.schema.json",
+          "description": "All results of the experiment, with the ranges of ten seeds and the repetition counts.",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/generated-text-statistics/generated-text-statistics-complete.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/generated-text-statistics/generated-text-statistics-complete.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "position-statistics",
+      "title": "Position statistics of signs and words",
+      "description": "How far right in the line words with certain signs stand, how words meet at the space, and word length by place.",
+      "purpose": "Test claims that signs and words prefer places in the line and paragraph.",
+      "category": "linguistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 407,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "Paragraph text of ZL 3b. Groups with fewer than 50 words on one side are left out.",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "Davis, L. F. (2020). How many glyphs and how many scribes? Manuscript Studies 5(1). Scribe labels, as recorded in ZL 3b",
+          "url": "https://doi.org/10.1353/mns.2020.0011",
+          "licence": null
+        }
+      ],
+      "methodology": "Paragraph text of ZL 3b. Rightwardness runs from 0 at the start of a line to 1 at its end and compares words that differ in one sign only. Intervals come from 4,000 draws of whole sheets of parchment, because pages of one sheet are not independent. Deviation is half the sum of absolute differences between observed and expected pairs, in percent.",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "Section, Currier language and scribe overlap strongly. A difference between two sections may come from any of them.",
+        "The analysis is exploratory work of Open Voynich and has not been peer reviewed.",
+        "Values are rounded to five significant digits, as in the published figures of the topic.",
+        "Some groups have only 3 to 8 sheets, so their intervals are probably too narrow."
+      ],
+      "citation": "Tsai, P.-H. (2026). Position statistics of signs and words (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "line-statistics",
+        "glyph-positions"
+      ],
+      "research": [
+        "/discoveries/hidden-rules-of-writing"
+      ],
+      "fingerprint": "a2817d56a7ff78e5",
+      "dataDigest": "ece16e041e76bbd13ea77ccf97df80334c9cf70ae28fc9ee109cc25eddee0aac",
+      "schemaDigest": "46f60677356db7aea92de5faccf509e9c9c503e2904ea239f9b4509b34f7516f",
+      "tables": [
+        {
+          "name": "rightwardness",
+          "key": [
+            "pair",
+            "group"
+          ],
+          "columns": [
+            {
+              "name": "pair",
+              "type": "string",
+              "nullable": false,
+              "description": "The two signs that are exchanged, such as sh-ch."
+            },
+            {
+              "name": "group",
+              "type": "string",
+              "nullable": false,
+              "description": "all, or a section, scribe (hand) or Currier language."
+            },
+            {
+              "name": "words_first",
+              "type": "integer",
+              "nullable": false,
+              "description": "Words with the first sign."
+            },
+            {
+              "name": "words_second",
+              "type": "integer",
+              "nullable": false,
+              "description": "Words with the second sign."
+            },
+            {
+              "name": "mean_first",
+              "type": "number",
+              "nullable": false,
+              "description": "Mean place of words with the first sign."
+            },
+            {
+              "name": "mean_second",
+              "type": "number",
+              "nullable": false,
+              "description": "Mean place of words with the second sign."
+            },
+            {
+              "name": "difference",
+              "type": "number",
+              "nullable": false,
+              "description": "Second mean minus first mean."
+            },
+            {
+              "name": "interval_low",
+              "type": "number",
+              "nullable": true,
+              "description": "Lower end of the 95% interval from draws of sheets."
+            },
+            {
+              "name": "interval_high",
+              "type": "number",
+              "nullable": true,
+              "description": "Upper end of the 95% interval from draws of sheets."
+            },
+            {
+              "name": "sheets",
+              "type": "integer",
+              "nullable": true,
+              "description": "Sheets of parchment in the group."
+            }
+          ]
+        },
+        {
+          "name": "word-breaks",
+          "key": [
+            "text",
+            "last",
+            "first"
+          ],
+          "columns": [
+            {
+              "name": "text",
+              "type": "string",
+              "nullable": false,
+              "description": "voynich: all paragraphs. voynichA and voynichB: Currier A and B."
+            },
+            {
+              "name": "last",
+              "type": "string",
+              "nullable": false,
+              "description": "Last sign of a word."
+            },
+            {
+              "name": "first",
+              "type": "string",
+              "nullable": false,
+              "description": "First sign of the next word on the line."
+            },
+            {
+              "name": "count",
+              "type": "integer",
+              "nullable": false,
+              "description": "Number of such pairs. The ten most common last and twelve most common first signs are listed."
+            }
+          ]
+        },
+        {
+          "name": "break-deviation",
+          "key": [
+            "text"
+          ],
+          "columns": [
+            {
+              "name": "text",
+              "type": "string",
+              "nullable": false,
+              "description": "Voynich text or a text for comparison."
+            },
+            {
+              "name": "pairs",
+              "type": "integer",
+              "nullable": false,
+              "description": "Pairs of neighbouring words."
+            },
+            {
+              "name": "deviation",
+              "type": "number",
+              "nullable": false,
+              "description": "Deviation from independence in percent, on all pairs."
+            },
+            {
+              "name": "deviation_9000",
+              "type": "number",
+              "nullable": false,
+              "description": "The same on 9,000 pairs. Use this to compare texts."
+            },
+            {
+              "name": "chance_9000",
+              "type": "number",
+              "nullable": false,
+              "description": "Mean deviation after shuffling, on 9,000 pairs."
+            }
+          ]
+        },
+        {
+          "name": "word-length-by-place",
+          "key": [
+            "place"
+          ],
+          "columns": [
+            {
+              "name": "place",
+              "type": "string",
+              "nullable": false,
+              "description": "middle: inside the line. top: first line. first, last: start and end of a line. before, after: next to a drawing."
+            },
+            {
+              "name": "words",
+              "type": "integer",
+              "nullable": false,
+              "description": "Words in the group. Each word is in one group only."
+            },
+            {
+              "name": "mean_length",
+              "type": "number",
+              "nullable": false,
+              "description": "Mean length in signs."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "rightwardness.csv",
+          "path": "linguistics/position-statistics/rightwardness.csv",
+          "size": 2349,
+          "sha256": "e16fc672cce15d5ddcdfb7e860b76c4470083273d549ca960ff7d77ae6605ab3",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "rightwardness",
+          "recordCount": 33,
+          "schema": "schemas/rightwardness.schema.json",
+          "description": "rightwardness: 10 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/position-statistics/rightwardness.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/position-statistics/rightwardness.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "rightwardness.json",
+          "path": "linguistics/position-statistics/rightwardness.json",
+          "size": 6571,
+          "sha256": "b4590ee5b434a9e79433e07aee425df47748893a7ad1c32eff3886aefea5c008",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "rightwardness",
+          "recordCount": 33,
+          "schema": "schemas/rightwardness.schema.json",
+          "description": "rightwardness: 10 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/position-statistics/rightwardness.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/position-statistics/rightwardness.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "word-breaks.csv",
+          "path": "linguistics/position-statistics/word-breaks.csv",
+          "size": 5764,
+          "sha256": "c7adc093eb4d105877b1b694d570ac2e3eee0b822bab9e666005a9401dae5d8e",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "word-breaks",
+          "recordCount": 360,
+          "schema": "schemas/word-breaks.schema.json",
+          "description": "word-breaks: 4 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/position-statistics/word-breaks.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/position-statistics/word-breaks.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "word-breaks.json",
+          "path": "linguistics/position-statistics/word-breaks.json",
+          "size": 19785,
+          "sha256": "70f76959bcdcfaad48a2bb94c0e7fba836652954b6548b31aeb0a574e375a798",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "word-breaks",
+          "recordCount": 360,
+          "schema": "schemas/word-breaks.schema.json",
+          "description": "word-breaks: 4 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/position-statistics/word-breaks.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/position-statistics/word-breaks.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "break-deviation.csv",
+          "path": "linguistics/position-statistics/break-deviation.csv",
+          "size": 322,
+          "sha256": "07328d42d38dab2926b8a5a138bd33bacfe1cc56c63a6cabd8758530e1298308",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "break-deviation",
+          "recordCount": 8,
+          "schema": "schemas/break-deviation.schema.json",
+          "description": "break-deviation: 5 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/position-statistics/break-deviation.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/position-statistics/break-deviation.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "break-deviation.json",
+          "path": "linguistics/position-statistics/break-deviation.json",
+          "size": 781,
+          "sha256": "9b6c1bad9bea996bf04a61b28d409f7937cdb473c37d873944646675b366cf1c",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "break-deviation",
+          "recordCount": 8,
+          "schema": "schemas/break-deviation.schema.json",
+          "description": "break-deviation: 5 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/position-statistics/break-deviation.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/position-statistics/break-deviation.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "word-length-by-place.csv",
+          "path": "linguistics/position-statistics/word-length-by-place.csv",
+          "size": 123,
+          "sha256": "bf437896e9b0765b94e5c05650b47fc52ae1704337b0256c4e761c30f69195cf",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "word-length-by-place",
+          "recordCount": 6,
+          "schema": "schemas/word-length-by-place.schema.json",
+          "description": "word-length-by-place: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/position-statistics/word-length-by-place.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/position-statistics/word-length-by-place.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "word-length-by-place.json",
+          "path": "linguistics/position-statistics/word-length-by-place.json",
+          "size": 312,
+          "sha256": "e13f0d84ca2cbab46bbc180780fd2705646f2e3111164e47e2115fd6736c08db",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "word-length-by-place",
+          "recordCount": 6,
+          "schema": "schemas/word-length-by-place.schema.json",
+          "description": "word-length-by-place: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/position-statistics/word-length-by-place.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/position-statistics/word-length-by-place.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "position-statistics-complete.json",
+          "path": "linguistics/position-statistics/position-statistics-complete.json",
+          "size": 10028,
+          "sha256": "f3b868f6359d35bea7e31df0161d92166edcddef1b9fb082ada8595276c22e18",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": null,
+          "recordCount": null,
+          "schema": "schemas/position-statistics-complete.schema.json",
+          "description": "All results of the experiment.",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/position-statistics/position-statistics-complete.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/position-statistics/position-statistics-complete.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "word-group-statistics",
+      "title": "Word group statistics",
+      "description": "Groups of pages by shared words, their agreement with published labels, and how word information grows with text size.",
+      "purpose": "Study whether pages with similar words also share a subject, a scribe or a language.",
+      "category": "linguistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 368,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "202 of 207 pages with paragraph text.",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "Davis, L. F. (2020). How many glyphs and how many scribes? Manuscript Studies 5(1). Scribe labels, as recorded in ZL 3b",
+          "url": "https://doi.org/10.1353/mns.2020.0011",
+          "licence": null
+        },
+        {
+          "title": "Montemurro, M. A. and Zanette, D. H. (2013). Keywords and co-occurrence patterns in the Voynich manuscript. PLOS ONE 8(6)",
+          "url": "https://doi.org/10.1371/journal.pone.0066344",
+          "licence": "CC-BY-4.0"
+        }
+      ],
+      "methodology": "Pages with at least 40 paragraph words of ZL 3b. Words are weighted by TF-IDF and pages compared by cosine. Six groups come from non-negative matrix factorization with ten starts. Labels are tested by exchanging them between whole sheets, 999 times. Information curves follow Montemurro and Zanette (2013).",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "Section, Currier language and scribe overlap strongly. A difference between two sections may come from any of them.",
+        "The analysis is exploratory work of Open Voynich and has not been peer reviewed.",
+        "Values are rounded to five significant digits, as in the published figures of the topic.",
+        "Groups are the result of one method and one number of groups. They are not topics in the sense of a subject."
+      ],
+      "citation": "Tsai, P.-H. (2026). Word group statistics (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "word-frequencies",
+        "scribe-statistics"
+      ],
+      "research": [
+        "/discoveries/meaning-without-reading"
+      ],
+      "fingerprint": "3c963309c03ce701",
+      "dataDigest": "58f7a10d1fd3e008030c852b3c1552fe3a023d6a4a29cd4b9bdfb8474918de37",
+      "schemaDigest": "fdbd53d1f8af1cd0c58fa88a9bab12ac2160a214fc91cf698913d34abef88320",
+      "tables": [
+        {
+          "name": "page-groups",
+          "key": [
+            "page"
+          ],
+          "columns": [
+            {
+              "name": "page",
+              "type": "string",
+              "nullable": false,
+              "description": "Folio side in the notation of ZL 3b, such as f1r. Panels of a foldout count separately."
+            },
+            {
+              "name": "words",
+              "type": "integer",
+              "nullable": false,
+              "description": "Paragraph words that were used."
+            },
+            {
+              "name": "group",
+              "type": "integer",
+              "nullable": false,
+              "description": "Group from 1 to 6. The numbers have no order."
+            }
+          ]
+        },
+        {
+          "name": "group-words",
+          "key": [
+            "group",
+            "rank"
+          ],
+          "columns": [
+            {
+              "name": "group",
+              "type": "integer",
+              "nullable": false,
+              "description": "Group from 1 to 6."
+            },
+            {
+              "name": "rank",
+              "type": "integer",
+              "nullable": false,
+              "description": "Place by weight in the group."
+            },
+            {
+              "name": "word",
+              "type": "string",
+              "nullable": false,
+              "description": "Word in EVA."
+            }
+          ]
+        },
+        {
+          "name": "label-agreement",
+          "key": [
+            "label"
+          ],
+          "columns": [
+            {
+              "name": "label",
+              "type": "string",
+              "nullable": false,
+              "description": "Published label: section, hand, language, or both (section and hand together)."
+            },
+            {
+              "name": "agreement",
+              "type": "number",
+              "nullable": false,
+              "description": "Mean adjusted Rand index over ten starts. 1 is identical, 0 is chance."
+            },
+            {
+              "name": "lowest",
+              "type": "number",
+              "nullable": false,
+              "description": "Lowest of the ten starts."
+            },
+            {
+              "name": "highest",
+              "type": "number",
+              "nullable": false,
+              "description": "Highest of the ten starts."
+            },
+            {
+              "name": "chance_95",
+              "type": "number",
+              "nullable": false,
+              "description": "95th percentile after exchanging labels between sheets."
+            },
+            {
+              "name": "chance_highest",
+              "type": "number",
+              "nullable": false,
+              "description": "Highest value after exchanging labels."
+            }
+          ]
+        },
+        {
+          "name": "information-curves",
+          "key": [
+            "text",
+            "parts"
+          ],
+          "columns": [
+            {
+              "name": "text",
+              "type": "string",
+              "nullable": false,
+              "description": "voynich, latin, english, italian and timm: 10,406 words each. voynichWhole: all 34,780 words."
+            },
+            {
+              "name": "parts",
+              "type": "integer",
+              "nullable": false,
+              "description": "Number of equal parts of the text."
+            },
+            {
+              "name": "bits_per_word",
+              "type": "number",
+              "nullable": false,
+              "description": "Information of words about the part they stand in, above chance."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "page-groups.csv",
+          "path": "linguistics/word-group-statistics/page-groups.csv",
+          "size": 2182,
+          "sha256": "9f69693f28f5769bffb489f50b5b7a6116c6b640882d1368120c99c09d1721d0",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "page-groups",
+          "recordCount": 202,
+          "schema": "schemas/page-groups.schema.json",
+          "description": "page-groups: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-group-statistics/page-groups.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-group-statistics/page-groups.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "page-groups.json",
+          "path": "linguistics/word-group-statistics/page-groups.json",
+          "size": 7824,
+          "sha256": "f56e96b7e5df862685d1e7002636bac3856c7a3f9a2bdb62b080fb6adea1d2b9",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "page-groups",
+          "recordCount": 202,
+          "schema": "schemas/page-groups.schema.json",
+          "description": "page-groups: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-group-statistics/page-groups.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-group-statistics/page-groups.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "group-words.csv",
+          "path": "linguistics/word-group-statistics/group-words.csv",
+          "size": 739,
+          "sha256": "e600f22c46592744e644653dc78df607d0df5375f463c2451c82d334899103aa",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "group-words",
+          "recordCount": 72,
+          "schema": "schemas/group-words.schema.json",
+          "description": "group-words: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-group-statistics/group-words.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-group-statistics/group-words.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "group-words.json",
+          "path": "linguistics/word-group-statistics/group-words.json",
+          "size": 2670,
+          "sha256": "187d1523922b47397be2e809aa7774f5b21595a02f823910732509014a24d71d",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "group-words",
+          "recordCount": 72,
+          "schema": "schemas/group-words.schema.json",
+          "description": "group-words: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-group-statistics/group-words.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-group-statistics/group-words.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "label-agreement.csv",
+          "path": "linguistics/word-group-statistics/label-agreement.csv",
+          "size": 244,
+          "sha256": "988f35c14f1bbb84a8033928b026675c8146d96937fd5fd6e0efeb3e335ab7ef",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "label-agreement",
+          "recordCount": 4,
+          "schema": "schemas/label-agreement.schema.json",
+          "description": "label-agreement: 6 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-group-statistics/label-agreement.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-group-statistics/label-agreement.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "label-agreement.json",
+          "path": "linguistics/word-group-statistics/label-agreement.json",
+          "size": 483,
+          "sha256": "01011d279f0fb1fb7a31dd5154c71c668e409d3ab4ce0e95bee5551d1572cca9",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "label-agreement",
+          "recordCount": 4,
+          "schema": "schemas/label-agreement.schema.json",
+          "description": "label-agreement: 6 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-group-statistics/label-agreement.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-group-statistics/label-agreement.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "information-curves.csv",
+          "path": "linguistics/word-group-statistics/information-curves.csv",
+          "size": 1740,
+          "sha256": "0c291e01ae4b340fe95dbf55ac2e2670c9c1abcda5e33afc80ae26c78f4b04b2",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "information-curves",
+          "recordCount": 90,
+          "schema": "schemas/information-curves.schema.json",
+          "description": "information-curves: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-group-statistics/information-curves.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-group-statistics/information-curves.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "information-curves.json",
+          "path": "linguistics/word-group-statistics/information-curves.json",
+          "size": 4958,
+          "sha256": "e2a1c712568568fe73cdcc23857ee66c6e9d9a880e4237bb6116d77ca44462eb",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "information-curves",
+          "recordCount": 90,
+          "schema": "schemas/information-curves.schema.json",
+          "description": "information-curves: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-group-statistics/information-curves.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-group-statistics/information-curves.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "word-group-statistics-complete.json",
+          "path": "linguistics/word-group-statistics/word-group-statistics-complete.json",
+          "size": 32987,
+          "sha256": "24b3a3b684d65ae6a0427f0cc67ccbd8f1f6c5e54509c38c1e65f33eaefad6b7",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": null,
+          "recordCount": null,
+          "schema": "schemas/word-group-statistics-complete.schema.json",
+          "description": "All results, with the word network and the shapes of all curves.",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/word-group-statistics/word-group-statistics-complete.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/word-group-statistics/word-group-statistics-complete.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "scribe-statistics",
+      "title": "Text statistics by scribe and language",
+      "description": "Published scribe and language of each page beside the guess of a simple program, with controls.",
+      "purpose": "Test how well the text alone tells the published scribes apart, and what else could explain it.",
+      "category": "manuscript",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 233,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "227 folio sides. The program was tested on pages of Scribes 1 to 3 with at least 40 paragraph words.",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "Davis, L. F. (2020). How many glyphs and how many scribes? Manuscript Studies 5(1). Scribe labels, as recorded in ZL 3b",
+          "url": "https://doi.org/10.1353/mns.2020.0011",
+          "licence": null
+        }
+      ],
+      "methodology": "Multinomial naive Bayes on groups of three characters. A whole sheet of parchment is held back at a time. The score is the mean share of right answers per class. Controls exchange the names between sheets.",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "Section, Currier language and scribe overlap strongly. A difference between two sections may come from any of them.",
+        "The analysis is exploratory work of Open Voynich and has not been peer reviewed.",
+        "Values are rounded to five significant digits, as in the published figures of the topic.",
+        "The score measures agreement with the labels of Davis (2020). It cannot count writers.",
+        "Nobody in the labels writes both languages, so scribe and language cannot be separated for Scribe 1."
+      ],
+      "citation": "Tsai, P.-H. (2026). Text statistics by scribe and language (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "page-statistics",
+        "word-group-statistics"
+      ],
+      "research": [
+        "/discoveries/how-many-scribes"
+      ],
+      "fingerprint": "2bde98670c15130a",
+      "dataDigest": "3ef70db725a1d86e1c596822dd25f9dbd35c86b08094976fd94170672c6d2df6",
+      "schemaDigest": "1ce427b5f20af1c4527facec3131008fbcf33800d50849c22071ddce087348b7",
+      "tables": [
+        {
+          "name": "scribe-pages",
+          "key": [
+            "page"
+          ],
+          "columns": [
+            {
+              "name": "page",
+              "type": "string",
+              "nullable": false,
+              "description": "Folio side in the notation of ZL 3b, such as f1r. Panels of a foldout count separately."
+            },
+            {
+              "name": "sheet",
+              "type": "string",
+              "nullable": true,
+              "description": "Sheet of parchment: quire letter and number of the bifolium."
+            },
+            {
+              "name": "section",
+              "type": "string",
+              "nullable": true,
+              "description": "Section by illustration, as in page-statistics."
+            },
+            {
+              "name": "currier_language",
+              "type": "string",
+              "nullable": true,
+              "description": "Currier language, A or B."
+            },
+            {
+              "name": "scribe",
+              "type": "string",
+              "nullable": true,
+              "description": "Scribe after Davis (2020). @ means more than one."
+            },
+            {
+              "name": "currier_hand",
+              "type": "string",
+              "nullable": true,
+              "description": "Hand after Currier, where given."
+            },
+            {
+              "name": "words",
+              "type": "integer",
+              "nullable": false,
+              "description": "Paragraph words of the page."
+            },
+            {
+              "name": "guess",
+              "type": "string",
+              "nullable": true,
+              "description": "Scribe 1, 2 or 3 as guessed by the program. Empty if the page was not tested."
+            }
+          ]
+        },
+        {
+          "name": "scribe-tests",
+          "key": [
+            "test"
+          ],
+          "columns": [
+            {
+              "name": "test",
+              "type": "string",
+              "nullable": false,
+              "description": "three: Scribes 1, 2, 3. herbal12, herbal25, herbal23: two scribes on plant pages. second, first: two subjects of Scribe 2 or 1."
+            },
+            {
+              "name": "score",
+              "type": "number",
+              "nullable": true,
+              "description": "Mean share of right answers per class. Empty if it cannot be estimated."
+            },
+            {
+              "name": "control_low",
+              "type": "number",
+              "nullable": true,
+              "description": "Lower end of the range of 95% of the controls."
+            },
+            {
+              "name": "control_high",
+              "type": "number",
+              "nullable": true,
+              "description": "Upper end of the range of 95% of the controls."
+            },
+            {
+              "name": "controls",
+              "type": "integer",
+              "nullable": true,
+              "description": "Number of controls."
+            },
+            {
+              "name": "reached",
+              "type": "integer",
+              "nullable": true,
+              "description": "Controls that reach the score."
+            },
+            {
+              "name": "p",
+              "type": "number",
+              "nullable": true,
+              "description": "Share of controls that reach the score, with the usual correction for sampled controls."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "scribe-pages.csv",
+          "path": "manuscript/scribe-statistics/scribe-pages.csv",
+          "size": 4841,
+          "sha256": "668855921de04c1e970cf21567b22c37717d7d2c4d556971a8d924e2779cbce0",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "scribe-pages",
+          "recordCount": 227,
+          "schema": "schemas/scribe-pages.schema.json",
+          "description": "scribe-pages: 8 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/manuscript/scribe-statistics/scribe-pages.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/manuscript/scribe-statistics/scribe-pages.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "scribe-pages.json",
+          "path": "manuscript/scribe-statistics/scribe-pages.json",
+          "size": 27973,
+          "sha256": "51cb666f43f358b902e9ae89d4ede25d3a8c7ed4d9ec14367893f8836501c77f",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "scribe-pages",
+          "recordCount": 227,
+          "schema": "schemas/scribe-pages.schema.json",
+          "description": "scribe-pages: 8 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/manuscript/scribe-statistics/scribe-pages.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/manuscript/scribe-statistics/scribe-pages.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "scribe-tests.csv",
+          "path": "manuscript/scribe-statistics/scribe-tests.csv",
+          "size": 297,
+          "sha256": "c5c5ab294ad34057f14d12ad7d3aaaf76da2da53efeecffcfa3f2987e88730b4",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "scribe-tests",
+          "recordCount": 6,
+          "schema": "schemas/scribe-tests.schema.json",
+          "description": "scribe-tests: 7 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/manuscript/scribe-statistics/scribe-tests.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/manuscript/scribe-statistics/scribe-tests.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "scribe-tests.json",
+          "path": "manuscript/scribe-statistics/scribe-tests.json",
+          "size": 713,
+          "sha256": "1df40b559809bc6d09ea23e286a052cce558bc9e5d13429b53d14c66025022d3",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "scribe-tests",
+          "recordCount": 6,
+          "schema": "schemas/scribe-tests.schema.json",
+          "description": "scribe-tests: 7 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/manuscript/scribe-statistics/scribe-tests.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/manuscript/scribe-statistics/scribe-tests.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "scribe-statistics-complete.json",
+          "path": "manuscript/scribe-statistics/scribe-statistics-complete.json",
+          "size": 32625,
+          "sha256": "6f363cc0c95ec301eea3e13c2464aa5360d8e9fa0147c7b1a0214bd49feda14e",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": null,
+          "recordCount": null,
+          "schema": "schemas/scribe-statistics-complete.schema.json",
+          "description": "All results, with the sheets of each test and the confusion matrix.",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/manuscript/scribe-statistics/scribe-statistics-complete.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/manuscript/scribe-statistics/scribe-statistics-complete.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "computing-statistics",
+      "title": "Word frequencies, hidden states and word networks",
+      "description": "Word and letter frequencies of five texts, hidden Markov models with two states, and two networks of the most common words.",
+      "purpose": "Repeat three classic computer analyses of the Voynich text and see what each can show.",
+      "category": "linguistics",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 458,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "Voynich text in Currier A and B, Latin, Italian and English. The networks use 202 pages with at least 40 paragraph words.",
+      "sources": [
+        {
+          "title": "ZL 3b, transliteration by René Zandbergen and Gabriel Landini",
+          "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+          "licence": "CC0-1.0"
+        },
+        {
+          "title": "Project Gutenberg: Caesar (218), Dante (1012), King James Bible (10)",
+          "url": "https://www.gutenberg.org/",
+          "licence": null
+        }
+      ],
+      "methodology": "Frequencies: the first 10,000 words of each text. Hidden states: the first 30,000 symbols, two states, best of six starts with fixed seeds. Networks: the 36 most common words of paragraph text. A link means that a pair is more than three standard deviations above 200 shuffled texts. At most the 44 strongest links are kept.",
+      "limitations": [
+        "The numbers describe a transliteration, which is an interpretation of the handwriting. They show nothing about meaning or language.",
+        "Section, Currier language and scribe overlap strongly. A difference between two sections may come from any of them.",
+        "The analysis is exploratory work of Open Voynich and has not been peer reviewed.",
+        "Values are rounded to five significant digits, as in the published figures of the topic.",
+        "Two hidden states are not vowels and consonants. The result depends on the alphabet of the transliteration.",
+        "A link between two words is not a grammatical relation."
+      ],
+      "citation": "Tsai, P.-H. (2026). Word frequencies, hidden states and word networks (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "word-frequencies",
+        "generated-text-statistics",
+        "word-group-statistics"
+      ],
+      "research": [
+        "/discoveries/computer-science"
+      ],
+      "fingerprint": "25c5dbd57edfc222",
+      "dataDigest": "b926d78b64d1581281b5152d04a1ec87382a1a24bc89a4250e419022e7aeec52",
+      "schemaDigest": "b0afe21f5a1d598792aa42753080f19e302e5ec773d9442989bf1bd77abe442a",
+      "tables": [
+        {
+          "name": "text-vocabulary",
+          "key": [
+            "text"
+          ],
+          "columns": [
+            {
+              "name": "text",
+              "type": "string",
+              "nullable": false,
+              "description": "voynichA and voynichB: body text in Currier A and B. latin, italian, english: Caesar, Dante, Genesis (King James)."
+            },
+            {
+              "name": "words",
+              "type": "integer",
+              "nullable": false,
+              "description": "Length of the text in words."
+            },
+            {
+              "name": "word_types",
+              "type": "integer",
+              "nullable": false,
+              "description": "Different words."
+            },
+            {
+              "name": "once",
+              "type": "integer",
+              "nullable": false,
+              "description": "Words that occur once."
+            }
+          ]
+        },
+        {
+          "name": "word-ranks",
+          "key": [
+            "text",
+            "rank"
+          ],
+          "columns": [
+            {
+              "name": "text",
+              "type": "string",
+              "nullable": false,
+              "description": "voynichA and voynichB: body text in Currier A and B. latin, italian, english: Caesar, Dante, Genesis (King James)."
+            },
+            {
+              "name": "rank",
+              "type": "integer",
+              "nullable": false,
+              "description": "Place of the word by frequency."
+            },
+            {
+              "name": "share",
+              "type": "number",
+              "nullable": true,
+              "description": "Share of all words. Empty if there is no such rank."
+            }
+          ]
+        },
+        {
+          "name": "frequent-words",
+          "key": [
+            "text",
+            "rank"
+          ],
+          "columns": [
+            {
+              "name": "text",
+              "type": "string",
+              "nullable": false,
+              "description": "voynichA and voynichB: body text in Currier A and B. latin, italian, english: Caesar, Dante, Genesis (King James)."
+            },
+            {
+              "name": "rank",
+              "type": "integer",
+              "nullable": false,
+              "description": "Place by frequency, 1 to 10."
+            },
+            {
+              "name": "word",
+              "type": "string",
+              "nullable": false,
+              "description": "The word. Voynich words are in EVA."
+            },
+            {
+              "name": "share",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of all words."
+            }
+          ]
+        },
+        {
+          "name": "letter-shares",
+          "key": [
+            "text",
+            "letter"
+          ],
+          "columns": [
+            {
+              "name": "text",
+              "type": "string",
+              "nullable": false,
+              "description": "voynichA and voynichB: body text in Currier A and B. latin, italian, english: Caesar, Dante, Genesis (King James)."
+            },
+            {
+              "name": "letter",
+              "type": "string",
+              "nullable": false,
+              "description": "Letter. Letters of EVA for Voynich text."
+            },
+            {
+              "name": "share",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of all letters. The 26 most common are listed."
+            }
+          ]
+        },
+        {
+          "name": "hidden-state-symbols",
+          "key": [
+            "model",
+            "symbol"
+          ],
+          "columns": [
+            {
+              "name": "model",
+              "type": "string",
+              "nullable": false,
+              "description": "latin: Latin letters. eva: Voynich B in EVA. joined: the same with benches, benched gallows and i-strokes as one symbol."
+            },
+            {
+              "name": "symbol",
+              "type": "string",
+              "nullable": false,
+              "description": "Symbol. \"space\" is the space between words."
+            },
+            {
+              "name": "share",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of the text."
+            },
+            {
+              "name": "first_state",
+              "type": "number",
+              "nullable": false,
+              "description": "Share of its occurrences that the first state writes. The first state is the one that writes the letter a."
+            }
+          ]
+        },
+        {
+          "name": "network-words",
+          "key": [
+            "word"
+          ],
+          "columns": [
+            {
+              "name": "word",
+              "type": "string",
+              "nullable": false,
+              "description": "Word in EVA."
+            },
+            {
+              "name": "count",
+              "type": "integer",
+              "nullable": false,
+              "description": "Occurrences on the pages used."
+            },
+            {
+              "name": "currier_language",
+              "type": "string",
+              "nullable": true,
+              "description": "A or B if the word is more than twice as frequent there. Otherwise empty."
+            },
+            {
+              "name": "group_next",
+              "type": "integer",
+              "nullable": true,
+              "description": "Group in the network of neighbours. Empty without a link."
+            },
+            {
+              "name": "group_page",
+              "type": "integer",
+              "nullable": true,
+              "description": "Group in the network of pages. Empty without a link."
+            }
+          ]
+        },
+        {
+          "name": "network-links",
+          "key": [
+            "network",
+            "first",
+            "second"
+          ],
+          "columns": [
+            {
+              "name": "network",
+              "type": "string",
+              "nullable": false,
+              "description": "next: words that stand side by side on a line. page: words that are frequent on the same pages."
+            },
+            {
+              "name": "first",
+              "type": "string",
+              "nullable": false,
+              "description": "One word of the pair."
+            },
+            {
+              "name": "second",
+              "type": "string",
+              "nullable": false,
+              "description": "The other word. The pair has no direction."
+            },
+            {
+              "name": "value",
+              "type": "number",
+              "nullable": false,
+              "description": "next: number of times side by side. page: correlation of the shares over the pages."
+            },
+            {
+              "name": "chance",
+              "type": "number",
+              "nullable": false,
+              "description": "Mean of the same value in 200 shuffled texts."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "text-vocabulary.csv",
+          "path": "linguistics/computing-statistics/text-vocabulary.csv",
+          "size": 146,
+          "sha256": "cec57c35bddd4e46140dc3cb9a8f6b7ff8938de28834b9d625d461a5bd5c70fc",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "text-vocabulary",
+          "recordCount": 5,
+          "schema": "schemas/text-vocabulary.schema.json",
+          "description": "text-vocabulary: 4 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/text-vocabulary.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/text-vocabulary.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "text-vocabulary.json",
+          "path": "linguistics/computing-statistics/text-vocabulary.json",
+          "size": 322,
+          "sha256": "7e8ca7608a2c7b0c83778b92d2b4f03daaa9aa4ecd44f362eb4588be4dc43ef6",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "text-vocabulary",
+          "recordCount": 5,
+          "schema": "schemas/text-vocabulary.schema.json",
+          "description": "text-vocabulary: 4 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/text-vocabulary.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/text-vocabulary.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "word-ranks.csv",
+          "path": "linguistics/computing-statistics/word-ranks.csv",
+          "size": 1829,
+          "sha256": "66d6b707391dfb6f5e41a04f2b32f2b182e9acb90e71f81c80777f0fe273a12f",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "word-ranks",
+          "recordCount": 100,
+          "schema": "schemas/word-ranks.schema.json",
+          "description": "word-ranks: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/word-ranks.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/word-ranks.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "word-ranks.json",
+          "path": "linguistics/computing-statistics/word-ranks.json",
+          "size": 4524,
+          "sha256": "6e7f73338627e12dbfdcafc4508da909e7264a98c0267e68e1ebdbb7e911050b",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "word-ranks",
+          "recordCount": 100,
+          "schema": "schemas/word-ranks.schema.json",
+          "description": "word-ranks: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/word-ranks.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/word-ranks.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "frequent-words.csv",
+          "path": "linguistics/computing-statistics/frequent-words.csv",
+          "size": 1075,
+          "sha256": "54cfcb7b6c7b162cba949e76ad01c2669a7e86a8bceb74affb06ec188f6d2cc0",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "frequent-words",
+          "recordCount": 50,
+          "schema": "schemas/frequent-words.schema.json",
+          "description": "frequent-words: 4 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/frequent-words.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/frequent-words.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "frequent-words.json",
+          "path": "linguistics/computing-statistics/frequent-words.json",
+          "size": 2857,
+          "sha256": "63477036ea0e692015e8c0d9c738d78cb172e7a84edf21474aa8b275476f844e",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "frequent-words",
+          "recordCount": 50,
+          "schema": "schemas/frequent-words.schema.json",
+          "description": "frequent-words: 4 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/frequent-words.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/frequent-words.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "letter-shares.csv",
+          "path": "linguistics/computing-statistics/letter-shares.csv",
+          "size": 2247,
+          "sha256": "70e2d7c4a2b9ee6d752acd4e04b64e6090da3c2ff4305804b3c0683358ae2033",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "letter-shares",
+          "recordCount": 116,
+          "schema": "schemas/letter-shares.schema.json",
+          "description": "letter-shares: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/letter-shares.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/letter-shares.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "letter-shares.json",
+          "path": "linguistics/computing-statistics/letter-shares.json",
+          "size": 5828,
+          "sha256": "7a0640f9a13c79a679b4f967f815f167d57c2d95af65ba7d1163a031487b8399",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "letter-shares",
+          "recordCount": 116,
+          "schema": "schemas/letter-shares.schema.json",
+          "description": "letter-shares: 3 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/letter-shares.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/letter-shares.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "hidden-state-symbols.csv",
+          "path": "linguistics/computing-statistics/hidden-state-symbols.csv",
+          "size": 1349,
+          "sha256": "30599dcc5f68e8f715cc3569bb3fd74c8a3aa79bdec7f34ccda99b48d3bcf3a1",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "hidden-state-symbols",
+          "recordCount": 63,
+          "schema": "schemas/hidden-state-symbols.schema.json",
+          "description": "hidden-state-symbols: 4 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/hidden-state-symbols.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/hidden-state-symbols.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "hidden-state-symbols.json",
+          "path": "linguistics/computing-statistics/hidden-state-symbols.json",
+          "size": 4219,
+          "sha256": "071d6fdb977e2a50c13d8b2b5e7baf2c4b3465f79224ad55eec97838f79d856b",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "hidden-state-symbols",
+          "recordCount": 63,
+          "schema": "schemas/hidden-state-symbols.schema.json",
+          "description": "hidden-state-symbols: 4 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/hidden-state-symbols.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/hidden-state-symbols.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "network-words.csv",
+          "path": "linguistics/computing-statistics/network-words.csv",
+          "size": 556,
+          "sha256": "7bffaed75b9bd2e966e72a0824e374acde550102799395be766e78b9912a8faa",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "network-words",
+          "recordCount": 36,
+          "schema": "schemas/network-words.schema.json",
+          "description": "network-words: 5 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/network-words.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/network-words.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "network-words.json",
+          "path": "linguistics/computing-statistics/network-words.json",
+          "size": 3017,
+          "sha256": "42d5038c89bfe18496a6846c5cfb42800355a46abe997eea98d198dc71edc3a9",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "network-words",
+          "recordCount": 36,
+          "schema": "schemas/network-words.schema.json",
+          "description": "network-words: 5 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/network-words.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/network-words.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "csv",
+          "filename": "network-links.csv",
+          "path": "linguistics/computing-statistics/network-links.csv",
+          "size": 2598,
+          "sha256": "47ed3baad757326a5ef5888a087d35438f28cea4090db8d8ddab0f164b19ebdb",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "network-links",
+          "recordCount": 88,
+          "schema": "schemas/network-links.schema.json",
+          "description": "network-links: 5 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/network-links.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/network-links.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "network-links.json",
+          "path": "linguistics/computing-statistics/network-links.json",
+          "size": 7231,
+          "sha256": "387b3e2311e0f8cb4b1f6f36d06b44b0db78ab00864afc38c879c09f261eaf24",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "network-links",
+          "recordCount": 88,
+          "schema": "schemas/network-links.schema.json",
+          "description": "network-links: 5 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/network-links.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/network-links.json",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "computing-statistics-complete.json",
+          "path": "linguistics/computing-statistics/computing-statistics-complete.json",
+          "size": 8704,
+          "sha256": "f17726452f770f09f98f36386b139f7427172f37cfbce065ec414afb7175aa8e",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": null,
+          "recordCount": null,
+          "schema": "schemas/computing-statistics-complete.schema.json",
+          "description": "All results, with the runs of each model and the positions of the drawings.",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/linguistics/computing-statistics/computing-statistics-complete.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/linguistics/computing-statistics/computing-statistics-complete.json",
+          "sourceUrl": null
+        }
+      ]
+    },
+    {
+      "id": "research-summaries",
+      "title": "Summaries of the research topics",
+      "description": "Title, question and kind of evidence of the research topics.",
+      "purpose": "An overview of the research topics of Open Voynich for people and programs.",
+      "category": "research",
+      "version": "1.0.0",
+      "schemaVersion": "1.0.0",
+      "publicationStatus": "published",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "recordCount": 10,
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "coverage": "10 of 11 topics. The topic on the page order presents hypotheses of others and is left out.",
+      "sources": [],
+      "methodology": "Written by the project. The complete text with its sources is on the page of each topic.",
+      "limitations": [
+        "The analysis is exploratory work of Open Voynich and has not been peer reviewed.",
+        "A question is not a finding. Read the page of the topic for the evidence on each side."
+      ],
+      "citation": "Tsai, P.-H. (2026). Summaries of the research topics (version 1.0.0) [Data set]. In Open Voynich Data (version 1.0.0). Open Voynich. https://github.com/Open-Voynich/open-voynich-data/releases/tag/v1.0.0",
+      "related": [
+        "generated-text-statistics",
+        "position-statistics",
+        "word-group-statistics",
+        "scribe-statistics",
+        "computing-statistics"
+      ],
+      "research": [
+        "/discoveries"
+      ],
+      "fingerprint": "3d125b201181545b",
+      "dataDigest": "a0337a974309bf5fbfad6ca057d76262f6895c94ad383c9fbb07e04caddf6f61",
+      "schemaDigest": "773ebca6958d377a9bfe7c2a2dc46a0ab538c7495a1f758c4474c5741862f344",
+      "tables": [
+        {
+          "name": "research-summaries",
+          "key": [
+            "topic"
+          ],
+          "columns": [
+            {
+              "name": "topic",
+              "type": "string",
+              "nullable": false,
+              "description": "Id of the topic, also in its address."
+            },
+            {
+              "name": "title_en",
+              "type": "string",
+              "nullable": false,
+              "description": "Title in English."
+            },
+            {
+              "name": "summary_en",
+              "type": "string",
+              "nullable": false,
+              "description": "One sentence on the topic."
+            },
+            {
+              "name": "question_en",
+              "type": "string",
+              "nullable": false,
+              "description": "Research question."
+            },
+            {
+              "name": "category",
+              "type": "string",
+              "nullable": false,
+              "description": "Subject."
+            },
+            {
+              "name": "evidence",
+              "type": "string",
+              "nullable": false,
+              "description": "What the topic rests on, joined with \"; \": synthesis, hypothesis, reproduction, experiment."
+            },
+            {
+              "name": "url",
+              "type": "string",
+              "nullable": false,
+              "description": "Page of the topic."
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "format": "csv",
+          "filename": "research-summaries.csv",
+          "path": "research/research-summaries/research-summaries.csv",
+          "size": 3917,
+          "sha256": "50ea3689273251f2ff956613458bc8e57bd4d175e45c1030ab951c51fd175130",
+          "mediaType": "text/csv",
+          "license": "CC-BY-4.0",
+          "table": "research-summaries",
+          "recordCount": 10,
+          "schema": "schemas/research-summaries.schema.json",
+          "description": "research-summaries: 7 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/research/research-summaries/research-summaries.csv",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/research/research-summaries/research-summaries.csv",
+          "sourceUrl": null
+        },
+        {
+          "format": "json",
+          "filename": "research-summaries.json",
+          "path": "research/research-summaries/research-summaries.json",
+          "size": 4734,
+          "sha256": "3a036b60ff6651333056adb46fdf50519beff5def1e4a5d1c3bae7d8d1884c50",
+          "mediaType": "application/json",
+          "license": "CC-BY-4.0",
+          "table": "research-summaries",
+          "recordCount": 10,
+          "schema": "schemas/research-summaries.schema.json",
+          "description": "research-summaries: 7 columns",
+          "provider": "github",
+          "versionedUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/v1.0.0/research/research-summaries/research-summaries.json",
+          "latestUrl": "https://raw.githubusercontent.com/Open-Voynich/open-voynich-data/main/research/research-summaries/research-summaries.json",
+          "sourceUrl": null
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "id": "complete",
+      "title": "Complete Research Data Package",
+      "description": "Every released dataset in all formats, with schemas and documentation.",
+      "datasets": [
+        "glyph-frequencies",
+        "glyph-positions",
+        "glyph-transitions",
+        "word-frequencies",
+        "page-statistics",
+        "line-statistics",
+        "generated-text-statistics",
+        "position-statistics",
+        "word-group-statistics",
+        "scribe-statistics",
+        "computing-statistics",
+        "research-summaries"
+      ],
+      "filename": "open-voynich-data-1.0.0-complete.zip"
+    },
+    {
+      "id": "manuscript-starter-kit",
+      "title": "Manuscript Starter Kit",
+      "description": "One row for each page, the glyph counts, and short summaries of the open questions. A place to begin.",
+      "datasets": [
+        "glyph-frequencies",
+        "page-statistics",
+        "research-summaries"
+      ],
+      "filename": "open-voynich-data-1.0.0-manuscript-starter-kit.zip"
+    },
+    {
+      "id": "computational-linguistics-kit",
+      "title": "Computational Linguistics Kit",
+      "description": "Glyphs, words, positions and comparisons with other texts.",
+      "datasets": [
+        "glyph-frequencies",
+        "glyph-positions",
+        "glyph-transitions",
+        "word-frequencies",
+        "line-statistics",
+        "generated-text-statistics",
+        "position-statistics",
+        "word-group-statistics",
+        "computing-statistics"
+      ],
+      "filename": "open-voynich-data-1.0.0-computational-linguistics-kit.zip"
+    },
+    {
+      "id": "manuscript-structure-kit",
+      "title": "Manuscript Structure Kit",
+      "description": "Pages, lines, sheets, scribes and groups of pages.",
+      "datasets": [
+        "page-statistics",
+        "line-statistics",
+        "word-group-statistics",
+        "scribe-statistics"
+      ],
+      "filename": "open-voynich-data-1.0.0-manuscript-structure-kit.zip"
+    },
+    {
+      "id": "ai-research-kit",
+      "title": "AI Research Kit",
+      "description": "Compact tables with catalog, data dictionary, relationships, methods, limits and a guide for work with AI models.",
+      "datasets": [
+        "glyph-frequencies",
+        "glyph-positions",
+        "glyph-transitions",
+        "word-frequencies",
+        "page-statistics",
+        "line-statistics",
+        "generated-text-statistics",
+        "position-statistics",
+        "word-group-statistics",
+        "scribe-statistics",
+        "computing-statistics",
+        "research-summaries"
+      ],
+      "filename": "open-voynich-data-1.0.0-ai-research-kit.zip"
+    }
+  ],
+  "releases": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-24",
+      "notes": [
+        "First release."
+      ],
+      "datasets": [
+        {
+          "id": "glyph-frequencies",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "glyph-positions",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "glyph-transitions",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "word-frequencies",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "page-statistics",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "line-statistics",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "generated-text-statistics",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "position-statistics",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "word-group-statistics",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "scribe-statistics",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "computing-statistics",
+          "version": "1.0.0",
+          "change": "added"
+        },
+        {
+          "id": "research-summaries",
+          "version": "1.0.0",
+          "change": "added"
+        }
+      ]
+    }
+  ]
+}

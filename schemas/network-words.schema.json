@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "network-words",
+  "description": "Word and letter frequencies of five texts, hidden Markov models with two states, and two networks of the most common words.",
+  "x-dataset": "computing-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "word"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "word",
+      "count",
+      "currier_language",
+      "group_next",
+      "group_page"
+    ],
+    "properties": {
+      "word": {
+        "type": "string",
+        "description": "Word in EVA."
+      },
+      "count": {
+        "type": "integer",
+        "description": "Occurrences on the pages used.",
+        "minimum": 1
+      },
+      "currier_language": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "A or B if the word is more than twice as frequent there. Otherwise empty.",
+        "enum": [
+          "A",
+          "B",
+          null
+        ]
+      },
+      "group_next": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Group in the network of neighbours. Empty without a link.",
+        "minimum": 1
+      },
+      "group_page": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Group in the network of pages. Empty without a link.",
+        "minimum": 1
+      }
+    }
+  }
+}

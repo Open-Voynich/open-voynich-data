@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rightwardness",
+  "description": "How far right in the line words with certain signs stand, how words meet at the space, and word length by place.",
+  "x-dataset": "position-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "pair",
+    "group"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "pair",
+      "group",
+      "words_first",
+      "words_second",
+      "mean_first",
+      "mean_second",
+      "difference",
+      "interval_low",
+      "interval_high",
+      "sheets"
+    ],
+    "properties": {
+      "pair": {
+        "type": "string",
+        "description": "The two signs that are exchanged, such as sh-ch."
+      },
+      "group": {
+        "type": "string",
+        "description": "all, or a section, scribe (hand) or Currier language."
+      },
+      "words_first": {
+        "type": "integer",
+        "description": "Words with the first sign.",
+        "minimum": 0
+      },
+      "words_second": {
+        "type": "integer",
+        "description": "Words with the second sign.",
+        "minimum": 0
+      },
+      "mean_first": {
+        "type": "number",
+        "description": "Mean place of words with the first sign.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "mean_second": {
+        "type": "number",
+        "description": "Mean place of words with the second sign.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "difference": {
+        "type": "number",
+        "description": "Second mean minus first mean."
+      },
+      "interval_low": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Lower end of the 95% interval from draws of sheets."
+      },
+      "interval_high": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Upper end of the 95% interval from draws of sheets."
+      },
+      "sheets": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Sheets of parchment in the group.",
+        "minimum": 0
+      }
+    }
+  }
+}

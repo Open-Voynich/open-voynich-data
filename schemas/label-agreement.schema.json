@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "label-agreement",
+  "description": "Groups of pages by shared words, their agreement with published labels, and how word information grows with text size.",
+  "x-dataset": "word-group-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "label"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "label",
+      "agreement",
+      "lowest",
+      "highest",
+      "chance_95",
+      "chance_highest"
+    ],
+    "properties": {
+      "label": {
+        "type": "string",
+        "description": "Published label: section, hand, language, or both (section and hand together).",
+        "enum": [
+          "section",
+          "hand",
+          "language",
+          "both"
+        ]
+      },
+      "agreement": {
+        "type": "number",
+        "description": "Mean adjusted Rand index over ten starts. 1 is identical, 0 is chance.",
+        "minimum": -1,
+        "maximum": 1
+      },
+      "lowest": {
+        "type": "number",
+        "description": "Lowest of the ten starts.",
+        "minimum": -1,
+        "maximum": 1
+      },
+      "highest": {
+        "type": "number",
+        "description": "Highest of the ten starts.",
+        "minimum": -1,
+        "maximum": 1
+      },
+      "chance_95": {
+        "type": "number",
+        "description": "95th percentile after exchanging labels between sheets.",
+        "minimum": -1,
+        "maximum": 1
+      },
+      "chance_highest": {
+        "type": "number",
+        "description": "Highest value after exchanging labels.",
+        "minimum": -1,
+        "maximum": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "information-curves",
+  "description": "Groups of pages by shared words, their agreement with published labels, and how word information grows with text size.",
+  "x-dataset": "word-group-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "text",
+    "parts"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "text",
+      "parts",
+      "bits_per_word"
+    ],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "voynich, latin, english, italian and timm: 10,406 words each. voynichWhole: all 34,780 words."
+      },
+      "parts": {
+        "type": "integer",
+        "description": "Number of equal parts of the text.",
+        "minimum": 2
+      },
+      "bits_per_word": {
+        "type": "number",
+        "description": "Information of words about the part they stand in, above chance."
+      }
+    }
+  }
+}

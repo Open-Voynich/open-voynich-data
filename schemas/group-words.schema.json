@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "group-words",
+  "description": "Groups of pages by shared words, their agreement with published labels, and how word information grows with text size.",
+  "x-dataset": "word-group-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "group",
+    "rank"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "group",
+      "rank",
+      "word"
+    ],
+    "properties": {
+      "group": {
+        "type": "integer",
+        "description": "Group from 1 to 6.",
+        "minimum": 1,
+        "maximum": 6
+      },
+      "rank": {
+        "type": "integer",
+        "description": "Place by weight in the group.",
+        "minimum": 1
+      },
+      "word": {
+        "type": "string",
+        "description": "Word in EVA."
+      }
+    }
+  }
+}

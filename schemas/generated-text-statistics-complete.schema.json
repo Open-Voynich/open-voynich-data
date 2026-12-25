@@ -1,0 +1,1754 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "generated-text-statistics-complete",
+  "description": "All results of the experiment, with the ranges of ten seeds and the repetition counts.",
+  "x-dataset": "generated-text-statistics",
+  "x-schema-version": "1.0.0",
+  "type": "object",
+  "properties": {
+    "words": {
+      "type": "integer"
+    },
+    "seeds": {
+      "type": "integer"
+    },
+    "measures": {
+      "type": "object",
+      "properties": {
+        "voynichA": {
+          "type": "object",
+          "properties": {
+            "words": {
+              "type": "integer"
+            },
+            "types": {
+              "type": "integer"
+            },
+            "h1": {
+              "type": "number"
+            },
+            "h2": {
+              "type": "number"
+            },
+            "length": {
+              "type": "number"
+            },
+            "lengthSd": {
+              "type": "number"
+            },
+            "mattr": {
+              "type": "number"
+            },
+            "hapax": {
+              "type": "number"
+            },
+            "repeat": {
+              "type": "number"
+            },
+            "similar": {
+              "type": "number"
+            },
+            "boundary": {
+              "type": "number"
+            },
+            "drift": {
+              "type": "number"
+            },
+            "lineStart": {
+              "type": "number"
+            },
+            "lengths": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "words",
+            "types",
+            "h1",
+            "h2",
+            "length",
+            "lengthSd",
+            "mattr",
+            "hapax",
+            "repeat",
+            "similar",
+            "boundary",
+            "drift",
+            "lineStart",
+            "lengths"
+          ],
+          "additionalProperties": false
+        },
+        "voynichB": {
+          "type": "object",
+          "properties": {
+            "words": {
+              "type": "integer"
+            },
+            "types": {
+              "type": "integer"
+            },
+            "h1": {
+              "type": "number"
+            },
+            "h2": {
+              "type": "number"
+            },
+            "length": {
+              "type": "number"
+            },
+            "lengthSd": {
+              "type": "number"
+            },
+            "mattr": {
+              "type": "number"
+            },
+            "hapax": {
+              "type": "number"
+            },
+            "repeat": {
+              "type": "number"
+            },
+            "similar": {
+              "type": "number"
+            },
+            "boundary": {
+              "type": "number"
+            },
+            "drift": {
+              "type": "number"
+            },
+            "lineStart": {
+              "type": "number"
+            },
+            "lengths": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "words",
+            "types",
+            "h1",
+            "h2",
+            "length",
+            "lengthSd",
+            "mattr",
+            "hapax",
+            "repeat",
+            "similar",
+            "boundary",
+            "drift",
+            "lineStart",
+            "lengths"
+          ],
+          "additionalProperties": false
+        },
+        "latin": {
+          "type": "object",
+          "properties": {
+            "words": {
+              "type": "integer"
+            },
+            "types": {
+              "type": "integer"
+            },
+            "h1": {
+              "type": "number"
+            },
+            "h2": {
+              "type": "number"
+            },
+            "length": {
+              "type": "number"
+            },
+            "lengthSd": {
+              "type": "number"
+            },
+            "mattr": {
+              "type": "number"
+            },
+            "hapax": {
+              "type": "number"
+            },
+            "repeat": {
+              "type": "integer"
+            },
+            "similar": {
+              "type": "number"
+            },
+            "boundary": {
+              "type": "number"
+            },
+            "drift": {
+              "type": "number"
+            },
+            "lineStart": {
+              "type": "null"
+            },
+            "lengths": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "words",
+            "types",
+            "h1",
+            "h2",
+            "length",
+            "lengthSd",
+            "mattr",
+            "hapax",
+            "repeat",
+            "similar",
+            "boundary",
+            "drift",
+            "lineStart",
+            "lengths"
+          ],
+          "additionalProperties": false
+        },
+        "italian": {
+          "type": "object",
+          "properties": {
+            "words": {
+              "type": "integer"
+            },
+            "types": {
+              "type": "integer"
+            },
+            "h1": {
+              "type": "number"
+            },
+            "h2": {
+              "type": "number"
+            },
+            "length": {
+              "type": "number"
+            },
+            "lengthSd": {
+              "type": "number"
+            },
+            "mattr": {
+              "type": "number"
+            },
+            "hapax": {
+              "type": "number"
+            },
+            "repeat": {
+              "type": "number"
+            },
+            "similar": {
+              "type": "number"
+            },
+            "boundary": {
+              "type": "number"
+            },
+            "drift": {
+              "type": "number"
+            },
+            "lineStart": {
+              "type": "number"
+            },
+            "lengths": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "words",
+            "types",
+            "h1",
+            "h2",
+            "length",
+            "lengthSd",
+            "mattr",
+            "hapax",
+            "repeat",
+            "similar",
+            "boundary",
+            "drift",
+            "lineStart",
+            "lengths"
+          ],
+          "additionalProperties": false
+        },
+        "english": {
+          "type": "object",
+          "properties": {
+            "words": {
+              "type": "integer"
+            },
+            "types": {
+              "type": "integer"
+            },
+            "h1": {
+              "type": "number"
+            },
+            "h2": {
+              "type": "number"
+            },
+            "length": {
+              "type": "number"
+            },
+            "lengthSd": {
+              "type": "number"
+            },
+            "mattr": {
+              "type": "number"
+            },
+            "hapax": {
+              "type": "number"
+            },
+            "repeat": {
+              "type": "number"
+            },
+            "similar": {
+              "type": "number"
+            },
+            "boundary": {
+              "type": "number"
+            },
+            "drift": {
+              "type": "number"
+            },
+            "lineStart": {
+              "type": "null"
+            },
+            "lengths": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "words",
+            "types",
+            "h1",
+            "h2",
+            "length",
+            "lengthSd",
+            "mattr",
+            "hapax",
+            "repeat",
+            "similar",
+            "boundary",
+            "drift",
+            "lineStart",
+            "lengths"
+          ],
+          "additionalProperties": false
+        },
+        "finnish": {
+          "type": "object",
+          "properties": {
+            "words": {
+              "type": "integer"
+            },
+            "types": {
+              "type": "integer"
+            },
+            "h1": {
+              "type": "number"
+            },
+            "h2": {
+              "type": "number"
+            },
+            "length": {
+              "type": "number"
+            },
+            "lengthSd": {
+              "type": "number"
+            },
+            "mattr": {
+              "type": "number"
+            },
+            "hapax": {
+              "type": "number"
+            },
+            "repeat": {
+              "type": "number"
+            },
+            "similar": {
+              "type": "number"
+            },
+            "boundary": {
+              "type": "number"
+            },
+            "drift": {
+              "type": "number"
+            },
+            "lineStart": {
+              "type": "number"
+            },
+            "lengths": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "words",
+            "types",
+            "h1",
+            "h2",
+            "length",
+            "lengthSd",
+            "mattr",
+            "hapax",
+            "repeat",
+            "similar",
+            "boundary",
+            "drift",
+            "lineStart",
+            "lengths"
+          ],
+          "additionalProperties": false
+        },
+        "timm": {
+          "type": "object",
+          "properties": {
+            "words": {
+              "type": "integer"
+            },
+            "types": {
+              "type": "integer"
+            },
+            "h1": {
+              "type": "number"
+            },
+            "h2": {
+              "type": "number"
+            },
+            "length": {
+              "type": "number"
+            },
+            "lengthSd": {
+              "type": "number"
+            },
+            "mattr": {
+              "type": "number"
+            },
+            "hapax": {
+              "type": "number"
+            },
+            "repeat": {
+              "type": "number"
+            },
+            "similar": {
+              "type": "number"
+            },
+            "boundary": {
+              "type": "number"
+            },
+            "drift": {
+              "type": "number"
+            },
+            "lineStart": {
+              "type": "number"
+            },
+            "lengths": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "words",
+            "types",
+            "h1",
+            "h2",
+            "length",
+            "lengthSd",
+            "mattr",
+            "hapax",
+            "repeat",
+            "similar",
+            "boundary",
+            "drift",
+            "lineStart",
+            "lengths"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "voynichA",
+        "voynichB",
+        "latin",
+        "italian",
+        "english",
+        "finnish",
+        "timm"
+      ],
+      "additionalProperties": false
+    },
+    "generated": {
+      "type": "object",
+      "properties": {
+        "naibbe": {
+          "type": "object",
+          "properties": {
+            "source": {
+              "type": "string"
+            },
+            "rate": {
+              "type": "integer"
+            },
+            "first": {
+              "type": "object",
+              "properties": {
+                "words": {
+                  "type": "integer"
+                },
+                "types": {
+                  "type": "integer"
+                },
+                "h1": {
+                  "type": "number"
+                },
+                "h2": {
+                  "type": "number"
+                },
+                "length": {
+                  "type": "number"
+                },
+                "lengthSd": {
+                  "type": "number"
+                },
+                "mattr": {
+                  "type": "number"
+                },
+                "hapax": {
+                  "type": "number"
+                },
+                "repeat": {
+                  "type": "number"
+                },
+                "similar": {
+                  "type": "number"
+                },
+                "boundary": {
+                  "type": "number"
+                },
+                "drift": {
+                  "type": "number"
+                },
+                "lineStart": {
+                  "type": "null"
+                },
+                "lengths": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "words",
+                "types",
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart",
+                "lengths"
+              ],
+              "additionalProperties": false
+            },
+            "range": {
+              "type": "object",
+              "properties": {
+                "h1": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "h2": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "length": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lengthSd": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "mattr": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "hapax": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "repeat": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "similar": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "boundary": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "drift": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lineStart": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "source",
+            "rate",
+            "first",
+            "range"
+          ],
+          "additionalProperties": false
+        },
+        "grille": {
+          "type": "object",
+          "properties": {
+            "source": {
+              "type": "string"
+            },
+            "rate": {
+              "type": "number"
+            },
+            "first": {
+              "type": "object",
+              "properties": {
+                "words": {
+                  "type": "integer"
+                },
+                "types": {
+                  "type": "integer"
+                },
+                "h1": {
+                  "type": "number"
+                },
+                "h2": {
+                  "type": "number"
+                },
+                "length": {
+                  "type": "number"
+                },
+                "lengthSd": {
+                  "type": "number"
+                },
+                "mattr": {
+                  "type": "number"
+                },
+                "hapax": {
+                  "type": "number"
+                },
+                "repeat": {
+                  "type": "number"
+                },
+                "similar": {
+                  "type": "number"
+                },
+                "boundary": {
+                  "type": "number"
+                },
+                "drift": {
+                  "type": "number"
+                },
+                "lineStart": {
+                  "type": "number"
+                },
+                "lengths": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "words",
+                "types",
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart",
+                "lengths"
+              ],
+              "additionalProperties": false
+            },
+            "range": {
+              "type": "object",
+              "properties": {
+                "h1": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "h2": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "length": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lengthSd": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "mattr": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "hapax": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "repeat": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "similar": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "boundary": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "drift": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lineStart": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "source",
+            "rate",
+            "first",
+            "range"
+          ],
+          "additionalProperties": false
+        },
+        "selfcitation": {
+          "type": "object",
+          "properties": {
+            "source": {
+              "type": "string"
+            },
+            "rate": {
+              "type": "number"
+            },
+            "first": {
+              "type": "object",
+              "properties": {
+                "words": {
+                  "type": "integer"
+                },
+                "types": {
+                  "type": "integer"
+                },
+                "h1": {
+                  "type": "number"
+                },
+                "h2": {
+                  "type": "number"
+                },
+                "length": {
+                  "type": "number"
+                },
+                "lengthSd": {
+                  "type": "number"
+                },
+                "mattr": {
+                  "type": "number"
+                },
+                "hapax": {
+                  "type": "number"
+                },
+                "repeat": {
+                  "type": "number"
+                },
+                "similar": {
+                  "type": "number"
+                },
+                "boundary": {
+                  "type": "number"
+                },
+                "drift": {
+                  "type": "number"
+                },
+                "lineStart": {
+                  "type": "number"
+                },
+                "lengths": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "words",
+                "types",
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart",
+                "lengths"
+              ],
+              "additionalProperties": false
+            },
+            "range": {
+              "type": "object",
+              "properties": {
+                "h1": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "h2": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "length": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lengthSd": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "mattr": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "hapax": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "repeat": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "similar": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "boundary": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "drift": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lineStart": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "source",
+            "rate",
+            "first",
+            "range"
+          ],
+          "additionalProperties": false
+        },
+        "markov": {
+          "type": "object",
+          "properties": {
+            "source": {
+              "type": "string"
+            },
+            "rate": {
+              "type": "integer"
+            },
+            "first": {
+              "type": "object",
+              "properties": {
+                "words": {
+                  "type": "integer"
+                },
+                "types": {
+                  "type": "integer"
+                },
+                "h1": {
+                  "type": "number"
+                },
+                "h2": {
+                  "type": "number"
+                },
+                "length": {
+                  "type": "number"
+                },
+                "lengthSd": {
+                  "type": "number"
+                },
+                "mattr": {
+                  "type": "number"
+                },
+                "hapax": {
+                  "type": "number"
+                },
+                "repeat": {
+                  "type": "number"
+                },
+                "similar": {
+                  "type": "number"
+                },
+                "boundary": {
+                  "type": "number"
+                },
+                "drift": {
+                  "type": "number"
+                },
+                "lineStart": {
+                  "type": "number"
+                },
+                "lengths": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "words",
+                "types",
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart",
+                "lengths"
+              ],
+              "additionalProperties": false
+            },
+            "range": {
+              "type": "object",
+              "properties": {
+                "h1": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "h2": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "length": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lengthSd": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "mattr": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "hapax": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "repeat": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "similar": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "boundary": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "drift": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lineStart": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "source",
+            "rate",
+            "first",
+            "range"
+          ],
+          "additionalProperties": false
+        },
+        "substitution": {
+          "type": "object",
+          "properties": {
+            "source": {
+              "type": "string"
+            },
+            "rate": {
+              "type": "integer"
+            },
+            "first": {
+              "type": "object",
+              "properties": {
+                "words": {
+                  "type": "integer"
+                },
+                "types": {
+                  "type": "integer"
+                },
+                "h1": {
+                  "type": "number"
+                },
+                "h2": {
+                  "type": "number"
+                },
+                "length": {
+                  "type": "number"
+                },
+                "lengthSd": {
+                  "type": "number"
+                },
+                "mattr": {
+                  "type": "number"
+                },
+                "hapax": {
+                  "type": "number"
+                },
+                "repeat": {
+                  "type": "integer"
+                },
+                "similar": {
+                  "type": "number"
+                },
+                "boundary": {
+                  "type": "number"
+                },
+                "drift": {
+                  "type": "number"
+                },
+                "lineStart": {
+                  "type": "null"
+                },
+                "lengths": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "words",
+                "types",
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart",
+                "lengths"
+              ],
+              "additionalProperties": false
+            },
+            "range": {
+              "type": "object",
+              "properties": {
+                "h1": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "h2": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "length": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lengthSd": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "mattr": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "hapax": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "repeat": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "similar": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "boundary": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "drift": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lineStart": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "source",
+            "rate",
+            "first",
+            "range"
+          ],
+          "additionalProperties": false
+        },
+        "shuffledWords": {
+          "type": "object",
+          "properties": {
+            "source": {
+              "type": "string"
+            },
+            "rate": {
+              "type": "integer"
+            },
+            "first": {
+              "type": "object",
+              "properties": {
+                "words": {
+                  "type": "integer"
+                },
+                "types": {
+                  "type": "integer"
+                },
+                "h1": {
+                  "type": "number"
+                },
+                "h2": {
+                  "type": "number"
+                },
+                "length": {
+                  "type": "number"
+                },
+                "lengthSd": {
+                  "type": "number"
+                },
+                "mattr": {
+                  "type": "number"
+                },
+                "hapax": {
+                  "type": "number"
+                },
+                "repeat": {
+                  "type": "number"
+                },
+                "similar": {
+                  "type": "number"
+                },
+                "boundary": {
+                  "type": "number"
+                },
+                "drift": {
+                  "type": "number"
+                },
+                "lineStart": {
+                  "type": "number"
+                },
+                "lengths": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "words",
+                "types",
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart",
+                "lengths"
+              ],
+              "additionalProperties": false
+            },
+            "range": {
+              "type": "object",
+              "properties": {
+                "h1": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "h2": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "length": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lengthSd": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "mattr": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "hapax": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "repeat": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "similar": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "boundary": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "drift": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lineStart": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "source",
+            "rate",
+            "first",
+            "range"
+          ],
+          "additionalProperties": false
+        },
+        "shuffledGlyphs": {
+          "type": "object",
+          "properties": {
+            "source": {
+              "type": "string"
+            },
+            "rate": {
+              "type": "integer"
+            },
+            "first": {
+              "type": "object",
+              "properties": {
+                "words": {
+                  "type": "integer"
+                },
+                "types": {
+                  "type": "integer"
+                },
+                "h1": {
+                  "type": "number"
+                },
+                "h2": {
+                  "type": "number"
+                },
+                "length": {
+                  "type": "number"
+                },
+                "lengthSd": {
+                  "type": "number"
+                },
+                "mattr": {
+                  "type": "number"
+                },
+                "hapax": {
+                  "type": "number"
+                },
+                "repeat": {
+                  "type": "number"
+                },
+                "similar": {
+                  "type": "number"
+                },
+                "boundary": {
+                  "type": "number"
+                },
+                "drift": {
+                  "type": "number"
+                },
+                "lineStart": {
+                  "type": "number"
+                },
+                "lengths": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "words",
+                "types",
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart",
+                "lengths"
+              ],
+              "additionalProperties": false
+            },
+            "range": {
+              "type": "object",
+              "properties": {
+                "h1": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "h2": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "length": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lengthSd": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "mattr": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "hapax": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "repeat": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "similar": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "boundary": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "drift": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "lineStart": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "h1",
+                "h2",
+                "length",
+                "lengthSd",
+                "mattr",
+                "hapax",
+                "repeat",
+                "similar",
+                "boundary",
+                "drift",
+                "lineStart"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "source",
+            "rate",
+            "first",
+            "range"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "naibbe",
+        "grille",
+        "selfcitation",
+        "markov",
+        "substitution",
+        "shuffledWords",
+        "shuffledGlyphs"
+      ],
+      "additionalProperties": false
+    },
+    "repetition": {
+      "type": "object",
+      "properties": {
+        "pairs": {
+          "type": "integer"
+        },
+        "runs": {
+          "type": "integer"
+        },
+        "first": {
+          "type": "integer"
+        },
+        "ten": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "mean": {
+          "type": "number"
+        },
+        "sd": {
+          "type": "number"
+        },
+        "low": {
+          "type": "integer"
+        },
+        "high": {
+          "type": "integer"
+        },
+        "atMostFirst": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "pairs",
+        "runs",
+        "first",
+        "ten",
+        "mean",
+        "sd",
+        "low",
+        "high",
+        "atMostFirst"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "words",
+    "seeds",
+    "measures",
+    "generated",
+    "repetition"
+  ],
+  "additionalProperties": false
+}

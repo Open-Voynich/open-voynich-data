@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "scribe-pages",
+  "description": "Published scribe and language of each page beside the guess of a simple program, with controls.",
+  "x-dataset": "scribe-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "page"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "page",
+      "sheet",
+      "section",
+      "currier_language",
+      "scribe",
+      "currier_hand",
+      "words",
+      "guess"
+    ],
+    "properties": {
+      "page": {
+        "type": "string",
+        "description": "Folio side in the notation of ZL 3b, such as f1r. Panels of a foldout count separately.",
+        "pattern": "^f(\\d+[rv]\\d*|Ros)$"
+      },
+      "sheet": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Sheet of parchment: quire letter and number of the bifolium."
+      },
+      "section": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Section by illustration, as in page-statistics."
+      },
+      "currier_language": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Currier language, A or B.",
+        "enum": [
+          "A",
+          "B",
+          null
+        ]
+      },
+      "scribe": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Scribe after Davis (2020). @ means more than one."
+      },
+      "currier_hand": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Hand after Currier, where given."
+      },
+      "words": {
+        "type": "integer",
+        "description": "Paragraph words of the page.",
+        "minimum": 0
+      },
+      "guess": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Scribe 1, 2 or 3 as guessed by the program. Empty if the page was not tested.",
+        "enum": [
+          "1",
+          "2",
+          "3",
+          null
+        ]
+      }
+    }
+  }
+}

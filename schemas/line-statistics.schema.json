@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "line-statistics",
+  "description": "Words and glyphs of every line, with its place on the page and in the paragraph. No text.",
+  "x-dataset": "line-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "transliteration",
+    "page",
+    "line"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "transliteration",
+      "page",
+      "line",
+      "type",
+      "paragraph",
+      "paragraph_position",
+      "special",
+      "words",
+      "incomplete_words",
+      "glyphs",
+      "illegible_glyphs"
+    ],
+    "properties": {
+      "transliteration": {
+        "type": "string",
+        "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a).",
+        "enum": [
+          "zl",
+          "it"
+        ]
+      },
+      "page": {
+        "type": "string",
+        "description": "Folio side in the notation of ZL 3b, such as f1r. Panels of a foldout count separately.",
+        "pattern": "^f(\\d+[rv]\\d*|Ros)$"
+      },
+      "line": {
+        "type": "integer",
+        "description": "Number of the line in the transliteration, by page.",
+        "minimum": 1
+      },
+      "type": {
+        "type": "string",
+        "description": "Kind of text in IVTFF: P paragraph, L label, C circle, R radius, with a second letter for details.",
+        "pattern": "^[PLCR][a-z0-9]$"
+      },
+      "paragraph": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Number of the paragraph on the page. Empty outside paragraphs.",
+        "minimum": 1
+      },
+      "paragraph_position": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Place of the line in its paragraph. only: a paragraph of one line.",
+        "enum": [
+          "first",
+          "middle",
+          "last",
+          "only",
+          null
+        ]
+      },
+      "special": {
+        "type": "boolean",
+        "description": "Special writing, left out of the other datasets."
+      },
+      "words": {
+        "type": "integer",
+        "description": "Words with every glyph legible.",
+        "minimum": 0
+      },
+      "incomplete_words": {
+        "type": "integer",
+        "description": "Words with an illegible glyph. They are not in words.",
+        "minimum": 0
+      },
+      "glyphs": {
+        "type": "integer",
+        "description": "Counted glyphs.",
+        "minimum": 0
+      },
+      "illegible_glyphs": {
+        "type": "integer",
+        "description": "Illegible glyphs. They are not in glyphs.",
+        "minimum": 0
+      }
+    }
+  }
+}

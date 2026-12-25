@@ -1,0 +1,556 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "computing-statistics-complete",
+  "description": "All results, with the runs of each model and the positions of the drawings.",
+  "x-dataset": "computing-statistics",
+  "x-schema-version": "1.0.0",
+  "type": "object",
+  "properties": {
+    "words": {
+      "type": "integer"
+    },
+    "ranks": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "frequency": {
+      "type": "object",
+      "properties": {
+        "voynichA": {
+          "type": "object",
+          "properties": {
+            "types": {
+              "type": "integer"
+            },
+            "once": {
+              "type": "integer"
+            },
+            "ranks": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "top": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            },
+            "letters": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            }
+          },
+          "required": [
+            "types",
+            "once",
+            "ranks",
+            "top",
+            "letters"
+          ],
+          "additionalProperties": false
+        },
+        "voynichB": {
+          "type": "object",
+          "properties": {
+            "types": {
+              "type": "integer"
+            },
+            "once": {
+              "type": "integer"
+            },
+            "ranks": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "top": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            },
+            "letters": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            }
+          },
+          "required": [
+            "types",
+            "once",
+            "ranks",
+            "top",
+            "letters"
+          ],
+          "additionalProperties": false
+        },
+        "latin": {
+          "type": "object",
+          "properties": {
+            "types": {
+              "type": "integer"
+            },
+            "once": {
+              "type": "integer"
+            },
+            "ranks": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "top": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            },
+            "letters": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            }
+          },
+          "required": [
+            "types",
+            "once",
+            "ranks",
+            "top",
+            "letters"
+          ],
+          "additionalProperties": false
+        },
+        "italian": {
+          "type": "object",
+          "properties": {
+            "types": {
+              "type": "integer"
+            },
+            "once": {
+              "type": "integer"
+            },
+            "ranks": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "top": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            },
+            "letters": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            }
+          },
+          "required": [
+            "types",
+            "once",
+            "ranks",
+            "top",
+            "letters"
+          ],
+          "additionalProperties": false
+        },
+        "english": {
+          "type": "object",
+          "properties": {
+            "types": {
+              "type": "integer"
+            },
+            "once": {
+              "type": "integer"
+            },
+            "ranks": {
+              "type": "array",
+              "items": {
+                "type": [
+                  "null",
+                  "number"
+                ]
+              }
+            },
+            "top": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            },
+            "letters": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            }
+          },
+          "required": [
+            "types",
+            "once",
+            "ranks",
+            "top",
+            "letters"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "voynichA",
+        "voynichB",
+        "latin",
+        "italian",
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "states": {
+      "type": "object",
+      "properties": {
+        "symbols": {
+          "type": "integer"
+        },
+        "latin": {
+          "type": "object",
+          "properties": {
+            "fits": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "change": {
+              "type": "number"
+            },
+            "y": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "symbols": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            }
+          },
+          "required": [
+            "fits",
+            "change",
+            "y",
+            "symbols"
+          ],
+          "additionalProperties": false
+        },
+        "eva": {
+          "type": "object",
+          "properties": {
+            "fits": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "change": {
+              "type": "number"
+            },
+            "y": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "symbols": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            }
+          },
+          "required": [
+            "fits",
+            "change",
+            "y",
+            "symbols"
+          ],
+          "additionalProperties": false
+        },
+        "joined": {
+          "type": "object",
+          "properties": {
+            "fits": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "change": {
+              "type": "number"
+            },
+            "y": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "symbols": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                }
+              }
+            }
+          },
+          "required": [
+            "fits",
+            "change",
+            "y",
+            "symbols"
+          ],
+          "additionalProperties": false
+        },
+        "unspaced": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        }
+      },
+      "required": [
+        "symbols",
+        "latin",
+        "eva",
+        "joined",
+        "unspaced"
+      ],
+      "additionalProperties": false
+    },
+    "network": {
+      "type": "object",
+      "properties": {
+        "pages": {
+          "type": "integer"
+        },
+        "words": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": [
+                "integer",
+                "string"
+              ]
+            }
+          }
+        },
+        "next": {
+          "type": "object",
+          "properties": {
+            "pairs": {
+              "type": "integer"
+            },
+            "beyond": {
+              "type": "integer"
+            },
+            "expected": {
+              "type": "number"
+            },
+            "modularity": {
+              "type": "number"
+            },
+            "group": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "places": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            },
+            "links": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "required": [
+            "pairs",
+            "beyond",
+            "expected",
+            "modularity",
+            "group",
+            "places",
+            "links"
+          ],
+          "additionalProperties": false
+        },
+        "page": {
+          "type": "object",
+          "properties": {
+            "pairs": {
+              "type": "integer"
+            },
+            "beyond": {
+              "type": "integer"
+            },
+            "expected": {
+              "type": "number"
+            },
+            "modularity": {
+              "type": "number"
+            },
+            "group": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "places": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            },
+            "links": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "required": [
+            "pairs",
+            "beyond",
+            "expected",
+            "modularity",
+            "group",
+            "places",
+            "links"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "pages",
+        "words",
+        "next",
+        "page"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "words",
+    "ranks",
+    "frequency",
+    "states",
+    "network"
+  ],
+  "additionalProperties": false
+}

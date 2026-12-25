@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "break-deviation",
+  "description": "How far right in the line words with certain signs stand, how words meet at the space, and word length by place.",
+  "x-dataset": "position-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "text"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "text",
+      "pairs",
+      "deviation",
+      "deviation_9000",
+      "chance_9000"
+    ],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "Voynich text or a text for comparison."
+      },
+      "pairs": {
+        "type": "integer",
+        "description": "Pairs of neighbouring words.",
+        "minimum": 0
+      },
+      "deviation": {
+        "type": "number",
+        "description": "Deviation from independence in percent, on all pairs.",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "deviation_9000": {
+        "type": "number",
+        "description": "The same on 9,000 pairs. Use this to compare texts.",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "chance_9000": {
+        "type": "number",
+        "description": "Mean deviation after shuffling, on 9,000 pairs.",
+        "minimum": 0,
+        "maximum": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+[
+{"label":"section","agreement":0.34957,"lowest":0.17437,"highest":0.39124,"chance_95":0.12456,"chance_highest":0.25358},
+{"label":"hand","agreement":0.48024,"lowest":0.28411,"highest":0.51079,"chance_95":0.094537,"chance_highest":0.18245},
+{"label":"language","agreement":0.40765,"lowest":0.29281,"highest":0.42697,"chance_95":0.059851,"chance_highest":0.13558},
+{"label":"both","agreement":0.58476,"lowest":0.34124,"highest":0.6347,"chance_95":0.15417,"chance_highest":0.29006}
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "from": {
+      "dataset": "line-statistics",
+      "table": "line-statistics",
+      "columns": [
+        "transliteration",
+        "page"
+      ]
+    },
+    "to": {
+      "dataset": "page-statistics",
+      "table": "page-statistics",
+      "columns": [
+        "transliteration",
+        "page"
+      ]
+    }
+  },
+  {
+    "from": {
+      "dataset": "generated-text-statistics",
+      "table": "word-length-distribution",
+      "columns": [
+        "text"
+      ]
+    },
+    "to": {
+      "dataset": "generated-text-statistics",
+      "table": "text-measures",
+      "columns": [
+        "text"
+      ]
+    }
+  },
+  {
+    "from": {
+      "dataset": "word-group-statistics",
+      "table": "page-groups",
+      "columns": [
+        "page"
+      ]
+    },
+    "to": {
+      "dataset": "page-statistics",
+      "table": "page-statistics",
+      "columns": [
+        "page"
+      ]
+    }
+  },
+  {
+    "from": {
+      "dataset": "scribe-statistics",
+      "table": "scribe-pages",
+      "columns": [
+        "page"
+      ]
+    },
+    "to": {
+      "dataset": "page-statistics",
+      "table": "page-statistics",
+      "columns": [
+        "page"
+      ]
+    }
+  },
+  {
+    "from": {
+      "dataset": "computing-statistics",
+      "table": "word-ranks",
+      "columns": [
+        "text"
+      ]
+    },
+    "to": {
+      "dataset": "computing-statistics",
+      "table": "text-vocabulary",
+      "columns": [
+        "text"
+      ]
+    }
+  },
+  {
+    "from": {
+      "dataset": "computing-statistics",
+      "table": "frequent-words",
+      "columns": [
+        "text"
+      ]
+    },
+    "to": {
+      "dataset": "computing-statistics",
+      "table": "text-vocabulary",
+      "columns": [
+        "text"
+      ]
+    }
+  },
+  {
+    "from": {
+      "dataset": "computing-statistics",
+      "table": "letter-shares",
+      "columns": [
+        "text"
+      ]
+    },
+    "to": {
+      "dataset": "computing-statistics",
+      "table": "text-vocabulary",
+      "columns": [
+        "text"
+      ]
+    }
+  },
+  {
+    "from": {
+      "dataset": "computing-statistics",
+      "table": "network-links",
+      "columns": [
+        "first"
+      ]
+    },
+    "to": {
+      "dataset": "computing-statistics",
+      "table": "network-words",
+      "columns": [
+        "word"
+      ]
+    }
+  },
+  {
+    "from": {
+      "dataset": "computing-statistics",
+      "table": "network-links",
+      "columns": [
+        "second"
+      ]
+    },
+    "to": {
+      "dataset": "computing-statistics",
+      "table": "network-words",
+      "columns": [
+        "word"
+      ]
+    }
+  }
+]

@@ -1,0 +1,8 @@
+[
+{"test":"three","score":0.80178,"control_low":0.1602,"control_high":0.48843,"controls":3000,"reached":0,"p":0.00033322},
+{"test":"herbal12","score":1,"control_low":0.35789,"control_high":0.74211,"controls":3000,"reached":0,"p":0.00033322},
+{"test":"herbal25","score":0.35,"control_low":0.13889,"control_high":0.75694,"controls":21,"reached":16,"p":0.7619},
+{"test":"herbal23","score":null,"control_low":null,"control_high":null,"controls":null,"reached":null,"p":null},
+{"test":"second","score":0.975,"control_low":0.12763,"control_high":0.82105,"controls":252,"reached":2,"p":0.0079365},
+{"test":"first","score":0.85888,"control_low":0.41753,"control_high":0.60938,"controls":2925,"reached":3,"p":0.0010256}
+]

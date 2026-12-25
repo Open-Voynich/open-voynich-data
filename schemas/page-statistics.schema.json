@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "page-statistics",
+  "description": "Lines, words, glyphs and entropy of every folio side, with quire, section, Currier language and scribe.",
+  "x-dataset": "page-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "transliteration",
+    "page"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "transliteration",
+      "page",
+      "position",
+      "quire",
+      "section",
+      "currier_language",
+      "scribe",
+      "lines",
+      "words",
+      "incomplete_words",
+      "glyphs",
+      "illegible_glyphs",
+      "word_types",
+      "glyph_types",
+      "entropy"
+    ],
+    "properties": {
+      "transliteration": {
+        "type": "string",
+        "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a).",
+        "enum": [
+          "zl",
+          "it"
+        ]
+      },
+      "page": {
+        "type": "string",
+        "description": "Folio side in the notation of ZL 3b, such as f1r. Panels of a foldout count separately.",
+        "pattern": "^f(\\d+[rv]\\d*|Ros)$"
+      },
+      "position": {
+        "type": "integer",
+        "description": "Place in the order of the file, from 1.",
+        "minimum": 1
+      },
+      "quire": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Quire letter, A to T without P and R. A is quire 1.",
+        "pattern": "^[A-T]$"
+      },
+      "section": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Section by illustration: H herbal, P pharmaceutical, B biological, A astronomical, C cosmological, Z zodiac, S stars, T text only.",
+        "enum": [
+          "H",
+          "P",
+          "B",
+          "A",
+          "C",
+          "Z",
+          "S",
+          "T",
+          null
+        ]
+      },
+      "currier_language": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Currier language, A or B. Empty if not classified.",
+        "enum": [
+          "A",
+          "B",
+          null
+        ]
+      },
+      "scribe": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Scribe after Davis (2020), 1 to 5. @ means more than one. Empty if not classified.",
+        "enum": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "@",
+          null
+        ]
+      },
+      "lines": {
+        "type": "integer",
+        "description": "Lines, labels and rings of body text.",
+        "minimum": 0
+      },
+      "words": {
+        "type": "integer",
+        "description": "Words with every glyph legible.",
+        "minimum": 0
+      },
+      "incomplete_words": {
+        "type": "integer",
+        "description": "Words with an illegible glyph. They are not in words.",
+        "minimum": 0
+      },
+      "glyphs": {
+        "type": "integer",
+        "description": "Counted glyphs.",
+        "minimum": 0
+      },
+      "illegible_glyphs": {
+        "type": "integer",
+        "description": "Illegible glyphs. They are not in glyphs.",
+        "minimum": 0
+      },
+      "word_types": {
+        "type": "integer",
+        "description": "Different complete words on the page.",
+        "minimum": 0
+      },
+      "glyph_types": {
+        "type": "integer",
+        "description": "Different glyphs on the page.",
+        "minimum": 0
+      },
+      "entropy": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Entropy of the glyphs of the page in bits per glyph. Empty without text.",
+        "minimum": 0
+      }
+    }
+  }
+}

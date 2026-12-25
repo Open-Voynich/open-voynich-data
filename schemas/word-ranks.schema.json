@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "word-ranks",
+  "description": "Word and letter frequencies of five texts, hidden Markov models with two states, and two networks of the most common words.",
+  "x-dataset": "computing-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "text",
+    "rank"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "text",
+      "rank",
+      "share"
+    ],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "voynichA and voynichB: body text in Currier A and B. latin, italian, english: Caesar, Dante, Genesis (King James)."
+      },
+      "rank": {
+        "type": "integer",
+        "description": "Place of the word by frequency.",
+        "minimum": 1
+      },
+      "share": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Share of all words. Empty if there is no such rank.",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  }
+}

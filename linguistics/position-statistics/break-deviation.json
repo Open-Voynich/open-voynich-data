@@ -1,0 +1,10 @@
+[
+{"text":"voynich","pairs":29744,"deviation":21.045,"deviation_9000":21.215,"chance_9000":3.6078},
+{"text":"voynichA","pairs":9046,"deviation":16.803,"deviation_9000":16.837,"chance_9000":4.1948},
+{"text":"voynichB","pairs":20258,"deviation":23.512,"deviation_9000":23.685,"chance_9000":3.3602},
+{"text":"timm","pairs":9632,"deviation":5.2874,"deviation_9000":5.2943,"chance_9000":3.146},
+{"text":"italian","pairs":10405,"deviation":13.642,"deviation_9000":13.399,"chance_9000":5.0813},
+{"text":"english","pairs":10406,"deviation":17.112,"deviation_9000":17.293,"chance_9000":6.4479},
+{"text":"latin","pairs":10406,"deviation":8.8031,"deviation_9000":9.1523,"chance_9000":5.8513},
+{"text":"finnish","pairs":10403,"deviation":6.5661,"deviation_9000":6.9245,"chance_9000":3.7815}
+]

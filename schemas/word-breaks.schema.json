@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "word-breaks",
+  "description": "How far right in the line words with certain signs stand, how words meet at the space, and word length by place.",
+  "x-dataset": "position-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "text",
+    "last",
+    "first"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "text",
+      "last",
+      "first",
+      "count"
+    ],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "voynich: all paragraphs. voynichA and voynichB: Currier A and B.",
+        "enum": [
+          "voynich",
+          "voynichA",
+          "voynichB"
+        ]
+      },
+      "last": {
+        "type": "string",
+        "description": "Last sign of a word."
+      },
+      "first": {
+        "type": "string",
+        "description": "First sign of the next word on the line."
+      },
+      "count": {
+        "type": "integer",
+        "description": "Number of such pairs. The ten most common last and twelve most common first signs are listed.",
+        "minimum": 0
+      }
+    }
+  }
+}

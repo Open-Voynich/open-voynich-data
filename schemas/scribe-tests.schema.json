@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "scribe-tests",
+  "description": "Published scribe and language of each page beside the guess of a simple program, with controls.",
+  "x-dataset": "scribe-statistics",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "test"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "test",
+      "score",
+      "control_low",
+      "control_high",
+      "controls",
+      "reached",
+      "p"
+    ],
+    "properties": {
+      "test": {
+        "type": "string",
+        "description": "three: Scribes 1, 2, 3. herbal12, herbal25, herbal23: two scribes on plant pages. second, first: two subjects of Scribe 2 or 1."
+      },
+      "score": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Mean share of right answers per class. Empty if it cannot be estimated.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "control_low": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Lower end of the range of 95% of the controls.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "control_high": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Upper end of the range of 95% of the controls.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "controls": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Number of controls.",
+        "minimum": 0
+      },
+      "reached": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Controls that reach the score.",
+        "minimum": 0
+      },
+      "p": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Share of controls that reach the score, with the usual correction for sampled controls.",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  }
+}

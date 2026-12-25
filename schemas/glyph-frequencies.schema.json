@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "glyph-frequencies",
+  "description": "Count, share, rank and spread over pages of every glyph in two transliterations.",
+  "x-dataset": "glyph-frequencies",
+  "x-schema-version": "1.0.0",
+  "x-key": [
+    "transliteration",
+    "glyph"
+  ],
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "transliteration",
+      "glyph",
+      "count",
+      "share",
+      "per_1000",
+      "rank",
+      "cumulative_share",
+      "pages",
+      "uncertain"
+    ],
+    "properties": {
+      "transliteration": {
+        "type": "string",
+        "description": "Transliteration that was counted: zl (Zandbergen and Landini, ZL 3b) or it (Takahashi, IT 2a).",
+        "enum": [
+          "zl",
+          "it"
+        ]
+      },
+      "glyph": {
+        "type": "string",
+        "description": "Glyph in EVA. A code such as @152; is a rare sign of extended EVA."
+      },
+      "count": {
+        "type": "integer",
+        "description": "Number of counted glyphs.",
+        "minimum": 1
+      },
+      "share": {
+        "type": "number",
+        "description": "Count divided by all counted glyphs of the transliteration.",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "per_1000": {
+        "type": "number",
+        "description": "Count per 1,000 counted glyphs.",
+        "minimum": 0
+      },
+      "rank": {
+        "type": "integer",
+        "description": "Position by count. Ties are ordered by EVA code.",
+        "minimum": 1
+      },
+      "cumulative_share": {
+        "type": "number",
+        "description": "Share of this glyph and all more frequent ones together.",
+        "minimum": 0,
+        "maximum": 1.0000001
+      },
+      "pages": {
+        "type": "integer",
+        "description": "Folio sides with this glyph.",
+        "minimum": 1
+      },
+      "uncertain": {
+        "type": "integer",
+        "description": "Counts that come from an uncertain reading. IT marks none.",
+        "minimum": 0
+      }
+    }
+  }
+}
