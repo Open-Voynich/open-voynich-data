@@ -1,11 +1,29 @@
 # Open Voynich Data
 
+[Official website](https://openvoynich.com) · [Open Data Portal](https://openvoynich.com/data) · [GitHub Releases](https://github.com/Open-Voynich/open-voynich-data/releases)
+
 Open data on the Voynich Manuscript (Beinecke MS 408) by Open Voynich: statistics of its writing, results of tests, and references. Every number can be traced to a source and a method.
 
 The data describe the manuscript. They do not decipher it, and they do not show that the text has a meaning.
 
 The programs, the calculations and the texts were made with AI assistance. Nobody has checked every record, and nothing here is
 peer reviewed. See [how AI was used](docs/AI_ASSISTANCE.md).
+
+## About the Open Voynich Project
+
+These data are part of [Open Voynich](https://openvoynich.com), an independent and open research platform for the Voynich Manuscript.
+
+**Our mission.** We hope AI and many people working together can move the decipherment of the Voynich manuscript forward. We gather the
+evidence in one place, link it to its sources and keep open questions visible, so anyone can check it and build on it.
+
+On the website you can use:
+
+- [Manuscript reader](https://openvoynich.com/manuscript): the pages of the manuscript in the scans of Yale, with the published works that discuss each page
+- [Research topics](https://openvoynich.com/discoveries): questions about the manuscript, followed through the literature with sources and limits
+- [Research library](https://openvoynich.com/library): publications, researchers, historical documents and claims, each with its source
+- [Research Lab](https://openvoynich.com/lab): glyph and word statistics, and scans beside transliterated text
+- [Knowledge Graph](https://openvoynich.com/graph): connections between pages, publications, researchers and evidence
+- [Open Data Portal](https://openvoynich.com/data): search, preview and download the datasets of this repository
 
 ## Datasets
 
